@@ -256,14 +256,6 @@
     "date_added": "2026-11-24"
   },
   {
-    "title": "Software Engineering Intern",
-    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern_2642953-1",
-    "company": "KLA",
-    "location": "Milpitas, CA",
-    "status": "Active",
-    "date_added": "2026-11-24"
-  },
-  {
     "title": "Research Scientist Intern, Machine Learning for Robust 3D Perception (PhD)",
     "url": "https://www.metacareers.com/jobs/1482835147112669/",
     "company": "Meta",
@@ -4856,14 +4848,6 @@
     "date_added": "2026-10-02"
   },
   {
-    "title": "Graphics Hardware Validation Undergraduate Engineering Intern",
-    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Graphics-Hardware-Validation-Undergraduate-Engineering-Intern_JR0287535",
-    "company": "Intel",
-    "location": "Canada, Toronto",
-    "status": "Active",
-    "date_added": "2026-10-02"
-  },
-  {
     "title": "Hardware Field Quality Engineer Intern (Summer 2027)",
     "url": "https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002",
     "company": "Lyft",
@@ -4940,14 +4924,6 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152918940",
     "company": "Bosch",
     "location": "Burlington, ON, Canada",
-    "status": "Active",
-    "date_added": "2026-10-01"
-  },
-  {
-    "title": "Hardware Engineer II (Co-op) - United States",
-    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Hardware-Engineer-II--Co-op----United-States_2025375",
-    "company": "Cisco",
-    "location": "San Jose, California, US",
     "status": "Active",
     "date_added": "2026-10-01"
   },
@@ -8472,6 +8448,14 @@
     "date_added": "2026-11-24"
   },
   {
+    "title": "Software Engineering Intern",
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern_2642953-1",
+    "company": "KLA",
+    "location": "Milpitas, CA",
+    "status": "Closed",
+    "date_added": "2026-11-24"
+  },
+  {
     "title": "Mixed Signal Design Engineering Intern",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Mixed-Signal-Design-Engineering-Intern_R267442",
     "company": "Analog Devices",
@@ -10664,6 +10648,14 @@
     "date_added": "2026-10-02"
   },
   {
+    "title": "Graphics Hardware Validation Undergraduate Engineering Intern",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Graphics-Hardware-Validation-Undergraduate-Engineering-Intern_JR0287535",
+    "company": "Intel",
+    "location": "Canada, Toronto",
+    "status": "Closed",
+    "date_added": "2026-10-02"
+  },
+  {
     "title": "Thermal Mechanical Engineering Undergraduate Intern, GPU Platforms",
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Thermal-Mechanical-Engineering-Undergraduate-Intern--GPU-Platforms_JR0287516",
     "company": "Intel",
@@ -10756,6 +10748,14 @@
     "url": "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Toronto-ON-CAN/Intern--Product-Management--Winter-2027-_26WD101442-2",
     "company": "Autodesk",
     "location": "Toronto, ON, CAN",
+    "status": "Closed",
+    "date_added": "2026-10-01"
+  },
+  {
+    "title": "Hardware Engineer II (Co-op) - United States",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Hardware-Engineer-II--Co-op----United-States_2025375",
+    "company": "Cisco",
+    "location": "San Jose, California, US",
     "status": "Closed",
     "date_added": "2026-10-01"
   },
