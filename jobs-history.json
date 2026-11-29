@@ -8,6 +8,14 @@
     "date_added": "2026-11-29"
   },
   {
+    "title": "Research Scientist Intern, PyTorch On-Device (PhD)",
+    "url": "https://www.metacareers.com/jobs/1446699654285629/",
+    "company": "Meta",
+    "location": "Menlo Park, CA",
+    "status": "Active",
+    "date_added": "2026-11-29"
+  },
+  {
     "title": "Research Intern - Machine Learning for Biology and Healthcare",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
     "company": "Microsoft",
@@ -6344,30 +6352,6 @@
     "date_added": "2026-09-20"
   },
   {
-    "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-    "url": "https://jobs.lever.co/palantir/5a28f3a5-8655-47f2-ab19-a79b8a319da8",
-    "company": "Palantir",
-    "location": "Washington, D.C.",
-    "status": "Active",
-    "date_added": "2026-09-20"
-  },
-  {
-    "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-    "url": "https://jobs.lever.co/palantir/701a9307-0619-45d3-b077-cabe9897cd12",
-    "company": "Palantir",
-    "location": "Honolulu, HI",
-    "status": "Active",
-    "date_added": "2026-09-20"
-  },
-  {
-    "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-    "url": "https://jobs.lever.co/palantir/91117724-9389-48dc-912f-98e48d4d45d8",
-    "company": "Palantir",
-    "location": "New York, NY",
-    "status": "Active",
-    "date_added": "2026-09-20"
-  },
-  {
     "title": "Forward Deployed Software Engineer, Internship - US Government",
     "url": "https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e",
     "company": "Palantir",
@@ -8044,14 +8028,6 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/113855697199735494-student-researcher-bsms-fall-2026",
     "company": "Google",
     "location": "Waterloo, ON, Canada; Toronto, ON, Canada",
-    "status": "Active",
-    "date_added": "2026-07-25"
-  },
-  {
-    "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
-    "url": "https://jobs.lever.co/palantir/33243fb5-6907-40c7-930c-968b25d825d0",
-    "company": "Palantir",
-    "location": "Palo Alto, CA",
     "status": "Active",
     "date_added": "2026-07-25"
   },
@@ -12280,6 +12256,30 @@
     "date_added": "2026-09-20"
   },
   {
+    "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
+    "url": "https://jobs.lever.co/palantir/5a28f3a5-8655-47f2-ab19-a79b8a319da8",
+    "company": "Palantir",
+    "location": "Washington, D.C.",
+    "status": "Closed",
+    "date_added": "2026-09-20"
+  },
+  {
+    "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
+    "url": "https://jobs.lever.co/palantir/701a9307-0619-45d3-b077-cabe9897cd12",
+    "company": "Palantir",
+    "location": "Honolulu, HI",
+    "status": "Closed",
+    "date_added": "2026-09-20"
+  },
+  {
+    "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
+    "url": "https://jobs.lever.co/palantir/91117724-9389-48dc-912f-98e48d4d45d8",
+    "company": "Palantir",
+    "location": "New York, NY",
+    "status": "Closed",
+    "date_added": "2026-09-20"
+  },
+  {
     "title": "Forward Deployed Software Engineer, Internship - Commercial",
     "url": "https://jobs.lever.co/palantir/d5486403-c050-4920-b2e0-91b69b61ebb2",
     "company": "Palantir",
@@ -15044,6 +15044,14 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393556917520",
     "company": "Microsoft",
     "location": "India, Multiple Locations, Multiple Locations",
+    "status": "Closed",
+    "date_added": "2026-07-25"
+  },
+  {
+    "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
+    "url": "https://jobs.lever.co/palantir/33243fb5-6907-40c7-930c-968b25d825d0",
+    "company": "Palantir",
+    "location": "Palo Alto, CA",
     "status": "Closed",
     "date_added": "2026-07-25"
   },
