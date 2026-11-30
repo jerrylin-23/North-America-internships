@@ -5288,14 +5288,6 @@
     "date_added": "2026-09-25"
   },
   {
-    "title": "Software Solutions PhD Intern New 2027",
-    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Solutions-PhD-Intern-New-2027_JR0287314",
-    "company": "Intel",
-    "location": "US, Oregon, Hillsboro",
-    "status": "Active",
-    "date_added": "2026-09-25"
-  },
-  {
     "title": "Applications Engineering  Intern",
     "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Applications-Engineering--Intern_2641540-1",
     "company": "KLA",
@@ -5388,14 +5380,6 @@
     "url": "https://job-boards.greenhouse.io/astranis/jobs/4704778006",
     "company": "Astranis",
     "location": "San Francisco",
-    "status": "Active",
-    "date_added": "2026-09-24"
-  },
-  {
-    "title": "Software Engineer Intern, Mobile (Winter 2027)",
-    "url": "https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7",
-    "company": "Notion",
-    "location": "San Francisco, California",
     "status": "Active",
     "date_added": "2026-09-24"
   },
@@ -5868,14 +5852,6 @@
     "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/USA-RESEARCH-TRIANGLE-PARK/Software-Consulting-Engineer-I--Intern--United-States_2025180",
     "company": "Cisco",
     "location": "USA-RESEARCH TRIANGLE PARK",
-    "status": "Active",
-    "date_added": "2026-09-20"
-  },
-  {
-    "title": "Security Engineer I (Intern) - United States",
-    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Security-Engineer-I--Intern----United-States_2025885",
-    "company": "Cisco",
-    "location": "RTP, North Carolina, US",
     "status": "Active",
     "date_added": "2026-09-20"
   },
@@ -11144,6 +11120,14 @@
     "date_added": "2026-09-25"
   },
   {
+    "title": "Software Solutions PhD Intern New 2027",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Solutions-PhD-Intern-New-2027_JR0287314",
+    "company": "Intel",
+    "location": "US, Oregon, Hillsboro",
+    "status": "Closed",
+    "date_added": "2026-09-25"
+  },
+  {
     "title": "System Software Engineering - PhD Intern",
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/System-Software-Engineering---PhD-Intern_JR0287457",
     "company": "Intel",
@@ -11260,6 +11244,14 @@
     "url": "https://www.metacareers.com/jobs/1609178343953401/",
     "company": "Meta",
     "location": "Bellevue, WA; Menlo Park, CA; New York, NY",
+    "status": "Closed",
+    "date_added": "2026-09-24"
+  },
+  {
+    "title": "Software Engineer Intern, Mobile (Winter 2027)",
+    "url": "https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7",
+    "company": "Notion",
+    "location": "San Francisco, California",
     "status": "Closed",
     "date_added": "2026-09-24"
   },
@@ -11908,6 +11900,14 @@
     "url": "https://job-boards.greenhouse.io/celonis/jobs/7627681003?gh_jid=7627681003",
     "company": "Celonis",
     "location": "New York, US, New York",
+    "status": "Closed",
+    "date_added": "2026-09-20"
+  },
+  {
+    "title": "Security Engineer I (Intern) - United States",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Security-Engineer-I--Intern----United-States_2025885",
+    "company": "Cisco",
+    "location": "RTP, North Carolina, US",
     "status": "Closed",
     "date_added": "2026-09-20"
   },
