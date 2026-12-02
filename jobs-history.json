@@ -1,5 +1,61 @@
 [
   {
+    "title": "AI Research Intern",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655",
+    "company": "Bosch",
+    "location": "Pittsburgh, PA, United States",
+    "status": "Active",
+    "date_added": "2026-12-02"
+  },
+  {
+    "title": "Manufacturing & Label Engineering Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000164669499",
+    "company": "Intuitive",
+    "location": "Sunnyvale, CA, United States",
+    "status": "Active",
+    "date_added": "2026-12-02"
+  },
+  {
+    "title": "Data Science & Analytics Engineering Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668224",
+    "company": "Intuitive",
+    "location": "Sunnyvale, CA, United States",
+    "status": "Active",
+    "date_added": "2026-12-02"
+  },
+  {
+    "title": "AI Solutions Engineering Intern, Global Operations",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668000",
+    "company": "Intuitive",
+    "location": "Sunnyvale, CA, United States",
+    "status": "Active",
+    "date_added": "2026-12-02"
+  },
+  {
+    "title": "Software Engineering Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668929",
+    "company": "Intuitive",
+    "location": "Sunnyvale, CA, United States",
+    "status": "Active",
+    "date_added": "2026-12-02"
+  },
+  {
+    "title": "Clinical Development Engineering Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668609",
+    "company": "Intuitive",
+    "location": "Sunnyvale, CA, United States",
+    "status": "Active",
+    "date_added": "2026-12-02"
+  },
+  {
+    "title": "Embedded Software Engineering Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668489",
+    "company": "Intuitive",
+    "location": "Sunnyvale, CA, United States",
+    "status": "Active",
+    "date_added": "2026-12-02"
+  },
+  {
     "title": "Software Dev Engineer Intern",
     "url": "https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
     "company": "Amazon",
@@ -270,14 +326,6 @@
     "location": "United States, California, Mountain View",
     "status": "Active",
     "date_added": "2026-11-28"
-  },
-  {
-    "title": "Network Analytics & Reporting Intern",
-    "url": "https://lucidmotors.com/careers/search/5306687007?gh_jid=5306687007",
-    "company": "Lucid Motors",
-    "location": "Amsterdam, NH",
-    "status": "Active",
-    "date_added": "2026-11-27"
   },
   {
     "title": "Salesforce Engineer Intern",
@@ -1520,14 +1568,6 @@
     "date_added": "2026-11-11"
   },
   {
-    "title": "Product Management Intern (MSP), Summer 2027",
-    "url": "https://www.rubrik.com/company/careers/departments/job.8346967?gh_jid=8346967",
-    "company": "Rubrik",
-    "location": "Palo Alto, CA",
-    "status": "Active",
-    "date_added": "2026-11-11"
-  },
-  {
     "title": "Summer 2027 Intern - Hardware Engineering",
     "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975864",
     "company": "Western Digital",
@@ -2619,7 +2659,7 @@
     "title": "Research Scientist Intern, Integrity (Trust and Safety) AI (PhD)",
     "url": "https://www.metacareers.com/jobs/1105933535765181/",
     "company": "Meta",
-    "location": "Bellevue, WA; Seattle, WA",
+    "location": "Bellevue, WA; Menlo Park, CA; Seattle, WA",
     "status": "Active",
     "date_added": "2026-10-29"
   },
@@ -2716,14 +2756,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10590368/network-development-engineer-intern-2027-summer",
     "company": "Amazon",
     "location": "Seattle, Washington, USA",
-    "status": "Active",
-    "date_added": "2026-10-27"
-  },
-  {
-    "title": "Intern - I&C and Network Engineer - Spring or Summer 2027",
-    "url": "https://jobs.lever.co/cfsenergy/cbf90690-2518-4c81-ace4-530e3b158545",
-    "company": "Commonwealth Fusion Systems",
-    "location": "Devens, MA",
     "status": "Active",
     "date_added": "2026-10-27"
   },
@@ -4392,7 +4424,7 @@
     "date_added": "2026-10-12"
   },
   {
-    "title": "IT Engineer Intern (Early Careers Summer 2027)",
+    "title": "IT Engineer Intern (Summer 2027), Early Career",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003",
     "company": "Affirm",
     "location": "San Francisco, California, United States",
@@ -4904,8 +4936,16 @@
     "date_added": "2026-10-05"
   },
   {
-    "title": "Software Engineer Intern (Summer 2027)",
+    "title": "Software Engineer Intern (Summer 2027), Early Career",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
+    "company": "Affirm",
+    "location": "San Francisco, California, United States",
+    "status": "Active",
+    "date_added": "2026-10-03"
+  },
+  {
+    "title": "Software Engineer (Machine Learning) Intern (Summer 2027)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
     "company": "Affirm",
     "location": "San Francisco, California, United States",
     "status": "Active",
@@ -5864,14 +5904,6 @@
     "date_added": "2026-09-20"
   },
   {
-    "title": "Associate Deployment Engineer - Galaxy Graduate Program",
-    "url": "https://job-boards.greenhouse.io/celonis/jobs/7627681003?gh_jid=7627681003",
-    "company": "Celonis",
-    "location": "New York, US, New York",
-    "status": "Active",
-    "date_added": "2026-09-20"
-  },
-  {
     "title": "Software Consulting Engineer I (Intern) United States",
     "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/USA-RESEARCH-TRIANGLE-PARK/Software-Consulting-Engineer-I--Intern--United-States_2025180",
     "company": "Cisco",
@@ -6592,14 +6624,6 @@
     "date_added": "2026-09-20"
   },
   {
-    "title": "Software Engineering Intern - Vehicle Controls (January - August 2027)",
-    "url": "https://jobs.ashbyhq.com/rivianvw.tech/e00c49b7-44c1-4f0c-af3c-2c7a7402185b",
-    "company": "Rivian and Volkswagen Group Technologies",
-    "location": "Vancouver, British Columbia",
-    "status": "Active",
-    "date_added": "2026-09-20"
-  },
-  {
     "title": "Account Development Representative Intern - Atlanta",
     "url": "https://www.samsara.com/company/careers/roles/8103119?gh_jid=8103119",
     "company": "Samsara",
@@ -6992,14 +7016,6 @@
     "date_added": "2026-09-20"
   },
   {
-    "title": "Embedded Software Engineering Intern (Summer 2027)",
-    "url": "https://www.zipline.com/open-roles/7978843003?gh_jid=7978843003",
-    "company": "Zipline",
-    "location": "South San Francisco, California, USA",
-    "status": "Active",
-    "date_added": "2026-09-20"
-  },
-  {
     "title": "Contract Student Worker Automation & Behavioral Science Engineer",
     "url": "https://jobs.lever.co/zoox/ba1f2937-abf0-4bde-86e9-e302202a6b0e",
     "company": "Zoox",
@@ -7042,14 +7058,6 @@
   {
     "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
     "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
-    "company": "Lyft",
-    "location": "San Francisco, CA",
-    "status": "Active",
-    "date_added": "2026-09-18"
-  },
-  {
-    "title": "Software Engineer Intern, Backend (Summer 2027 - SF)",
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8767726002?gh_jid=8767726002",
     "company": "Lyft",
     "location": "San Francisco, CA",
     "status": "Active",
@@ -7260,14 +7268,6 @@
     "url": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002",
     "company": "Lyft",
     "location": "Toronto, Canada",
-    "status": "Active",
-    "date_added": "2026-09-12"
-  },
-  {
-    "title": "Software Engineer Intern, Backend (Summer 2027 - Montreal)",
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8796054002?gh_jid=8796054002",
-    "company": "Lyft",
-    "location": "Montreal, Canada",
     "status": "Active",
     "date_added": "2026-09-12"
   },
@@ -8128,14 +8128,6 @@
     "date_added": "2026-07-09"
   },
   {
-    "title": "Campus UI Software Engineer (Intern)",
-    "url": "https://www.jumptrading.com/hr/job?gh_jid=8003019",
-    "company": "Jump Trading",
-    "location": "Chicago",
-    "status": "Active",
-    "date_added": "2026-07-09"
-  },
-  {
     "title": "Applied Research Intern, NLP - Fall 2026",
     "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Applied-Research-Intern--NLP---Fall-2026_JR2010488",
     "company": "NVIDIA",
@@ -8342,6 +8334,14 @@
     "location": "Sunnyvale, CA",
     "status": "Closed",
     "date_added": "2026-12-01"
+  },
+  {
+    "title": "Network Analytics & Reporting Intern",
+    "url": "https://lucidmotors.com/careers/search/5306687007?gh_jid=5306687007",
+    "company": "Lucid Motors",
+    "location": "Amsterdam, NH",
+    "status": "Closed",
+    "date_added": "2026-11-27"
   },
   {
     "title": "Logic Design Engineering Graduate Intern | SPE ISCP SFD Domain42",
@@ -8652,6 +8652,14 @@
     "url": "https://www.brex.com/careers/8936403002?gh_jid=8936403002",
     "company": "Brex",
     "location": "San Francisco, California, United States",
+    "status": "Closed",
+    "date_added": "2026-11-11"
+  },
+  {
+    "title": "Product Management Intern (MSP), Summer 2027",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8346967?gh_jid=8346967",
+    "company": "Rubrik",
+    "location": "Palo Alto, CA",
     "status": "Closed",
     "date_added": "2026-11-11"
   },
@@ -9220,6 +9228,14 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158110593",
     "company": "Bosch",
     "location": "Farmington Hills, MI, United States",
+    "status": "Closed",
+    "date_added": "2026-10-27"
+  },
+  {
+    "title": "Intern - I&C and Network Engineer - Spring or Summer 2027",
+    "url": "https://jobs.lever.co/cfsenergy/cbf90690-2518-4c81-ace4-530e3b158545",
+    "company": "Commonwealth Fusion Systems",
+    "location": "Devens, MA",
     "status": "Closed",
     "date_added": "2026-10-27"
   },
@@ -10598,14 +10614,6 @@
     "location": "TORONTO, Ontario, Canada",
     "status": "Closed",
     "date_added": "2026-10-05"
-  },
-  {
-    "title": "Software Engineer (Machine Learning) Intern (Summer 2027)",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
-    "company": "Affirm",
-    "location": "San Francisco, California, United States",
-    "status": "Closed",
-    "date_added": "2026-10-03"
   },
   {
     "title": "GPU & AI Accelerator Hardware Design Undergraduate Intern",
@@ -12056,6 +12064,14 @@
     "date_added": "2026-09-20"
   },
   {
+    "title": "Associate Deployment Engineer - Galaxy Graduate Program",
+    "url": "https://job-boards.greenhouse.io/celonis/jobs/7627681003?gh_jid=7627681003",
+    "company": "Celonis",
+    "location": "New York, US, New York",
+    "status": "Closed",
+    "date_added": "2026-09-20"
+  },
+  {
     "title": "Security Engineer I (Intern) - United States",
     "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Security-Engineer-I--Intern----United-States_2025885",
     "company": "Cisco",
@@ -12520,6 +12536,14 @@
     "date_added": "2026-09-20"
   },
   {
+    "title": "Software Engineering Intern - Vehicle Controls (January - August 2027)",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/e00c49b7-44c1-4f0c-af3c-2c7a7402185b",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "location": "Vancouver, British Columbia",
+    "status": "Closed",
+    "date_added": "2026-09-20"
+  },
+  {
     "title": "Associate Product Manager (New Grad)",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8199973?t=gh_src=&gh_jid=8199973",
     "company": "Robinhood",
@@ -12920,6 +12944,14 @@
     "date_added": "2026-09-20"
   },
   {
+    "title": "Embedded Software Engineering Intern (Summer 2027)",
+    "url": "https://www.zipline.com/open-roles/7978843003?gh_jid=7978843003",
+    "company": "Zipline",
+    "location": "South San Francisco, California, USA",
+    "status": "Closed",
+    "date_added": "2026-09-20"
+  },
+  {
     "title": "Civil and Structural Engineer Intern (Summer 2027)",
     "url": "https://www.zipline.com/open-roles/7920472003?gh_jid=7920472003",
     "company": "Zipline",
@@ -13220,6 +13252,14 @@
     "url": "https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-internship-summer-2027-usa",
     "company": "Amazon",
     "location": "Seattle, Washington, USA",
+    "status": "Closed",
+    "date_added": "2026-09-18"
+  },
+  {
+    "title": "Software Engineer Intern, Backend (Summer 2027 - SF)",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8767726002?gh_jid=8767726002",
+    "company": "Lyft",
+    "location": "San Francisco, CA",
     "status": "Closed",
     "date_added": "2026-09-18"
   },
@@ -13612,6 +13652,14 @@
     "url": "https://www.amazon.jobs/en/jobs/10537998/data-center-engineering-operations-technician-internship",
     "company": "Amazon",
     "location": "Sterling, Virginia, USA",
+    "status": "Closed",
+    "date_added": "2026-09-12"
+  },
+  {
+    "title": "Software Engineer Intern, Backend (Summer 2027 - Montreal)",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8796054002?gh_jid=8796054002",
+    "company": "Lyft",
+    "location": "Montreal, Canada",
     "status": "Closed",
     "date_added": "2026-09-12"
   },
@@ -15948,6 +15996,14 @@
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Silicon-Performance-Validation-and-Characterization-Intern_JR0284310",
     "company": "Intel",
     "location": "US, Arizona, Phoenix",
+    "status": "Closed",
+    "date_added": "2026-07-09"
+  },
+  {
+    "title": "Campus UI Software Engineer (Intern)",
+    "url": "https://www.jumptrading.com/hr/job?gh_jid=8003019",
+    "company": "Jump Trading",
+    "location": "Chicago",
     "status": "Closed",
     "date_added": "2026-07-09"
   },
