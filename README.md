@@ -1,7 +1,7 @@
 # 🍁 North America Tech Internships & Co-ops (Rolling)
 
 [![Scraper Status](https://img.shields.io/badge/scraper-automated-blueviolet?style=flat-square)](https://github.com/jerrylin-23/2027-canada-internships/actions)
-[![Active Postings](https://img.shields.io/badge/active%20postings-1021-green?style=flat-square)](#-active-postings-1021)
+[![Active Postings](https://img.shields.io/badge/active%20postings-1022-green?style=flat-square)](#-active-postings-1022)
 [![Last Scanned](https://img.shields.io/badge/last%20scanned-2026-12-04-blue?style=flat-square)](https://github.com/jerrylin-23/2027-canada-internships)
 [![GitHub stars](https://img.shields.io/github/stars/jerrylin-23/2027-canada-internships?style=social)](https://github.com/jerrylin-23/2027-canada-internships/stargazers)
 
@@ -12,11 +12,12 @@ An automated repository tracking Software Engineering (SWE), Machine Learning (M
 
 ---
 
-## 📈 Active Postings (1021)
+## 📈 Active Postings (1022)
 
 | Company | Role | Location | Status | Link | Date Added |
 |---------|------|----------|--------|------|------------|
 | **Amazon** | Robotics - System Admin Engineer Intern 2027 | `Austin, Texas, USA` | 🟢 Active | [Apply ↗](https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027) | 2026-12-04 |
+| **Amazon** | Software Engineering Intern | `San Francisco, California, USA` | 🟢 Active | [Apply ↗](https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern) | 2026-12-04 |
 | **Meta** | Research Scientist Intern, Robotics Sim-to-Real Learning (PhD) | `Redmond, WA` | 🟢 Active | [Apply ↗](https://www.metacareers.com/jobs/2080894872740181/) | 2026-12-04 |
 | **Meta** | Research Scientist Intern, Agentic Robot Policy (PhD) | `Redmond, WA` | 🟢 Active | [Apply ↗](https://www.metacareers.com/jobs/2145755106044175/) | 2026-12-04 |
 | **Microsoft** | Research Intern - AI-Assisted Hardware Design and Security | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557113289) | 2026-12-04 |
