@@ -736,14 +736,6 @@
     "date_added": "2026-11-25"
   },
   {
-    "title": "Data Engineering Intern",
-    "url": "https://jobs.ashbyhq.com/super.com/5251792e-093d-42c6-ae9e-08c656e90807",
-    "company": "Super.com",
-    "location": "Canada",
-    "status": "Active",
-    "date_added": "2026-11-25"
-  },
-  {
     "title": "Software Development Engineer Intern - Artificial General Intelligence (Summer 2027)",
     "url": "https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027",
     "company": "Amazon",
@@ -4328,14 +4320,6 @@
     "date_added": "2026-10-13"
   },
   {
-    "title": "Research Scientist Intern, Systems ML - SW/HW Co-Design - CPUSys (PhD)",
-    "url": "https://www.metacareers.com/jobs/2192664358300823/",
-    "company": "Meta",
-    "location": "Menlo Park, CA",
-    "status": "Active",
-    "date_added": "2026-10-13"
-  },
-  {
     "title": "Research Scientist Intern, AI & System Co-Design (PhD)",
     "url": "https://www.metacareers.com/jobs/1062032900196411/",
     "company": "Meta",
@@ -4698,14 +4682,6 @@
   {
     "title": "2027 Summer Intern, MS/PhD,  Research, Perception Foundation Models",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8257801",
-    "company": "Waymo",
-    "location": "Mountain View, CA, USA",
-    "status": "Active",
-    "date_added": "2026-10-07"
-  },
-  {
-    "title": "2027 Summer Intern, MS/PhD, Perception, Robotics",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8227633",
     "company": "Waymo",
     "location": "Mountain View, CA, USA",
     "status": "Active",
@@ -8192,6 +8168,14 @@
     "date_added": "2026-11-27"
   },
   {
+    "title": "Data Engineering Intern",
+    "url": "https://jobs.ashbyhq.com/super.com/5251792e-093d-42c6-ae9e-08c656e90807",
+    "company": "Super.com",
+    "location": "Canada",
+    "status": "Closed",
+    "date_added": "2026-11-25"
+  },
+  {
     "title": "Logic Design Engineering Graduate Intern | SPE ISCP SFD Domain42",
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/Logic-Design-Engineering-Graduate-Intern---SPE-ISCP-SFD-Domain42_JR0289549",
     "company": "Intel",
@@ -10152,6 +10136,14 @@
     "date_added": "2026-10-13"
   },
   {
+    "title": "Research Scientist Intern, Systems ML - SW/HW Co-Design - CPUSys (PhD)",
+    "url": "https://www.metacareers.com/jobs/2192664358300823/",
+    "company": "Meta",
+    "location": "Menlo Park, CA",
+    "status": "Closed",
+    "date_added": "2026-10-13"
+  },
+  {
     "title": "Product Design Engineering Intern",
     "url": "https://www.metacareers.com/jobs/1123001263407222/",
     "company": "Meta",
@@ -10484,6 +10476,14 @@
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-Solution-Architect---Undergraduate-Intern_JR0287931",
     "company": "Intel",
     "location": "US, Oregon, Hillsboro",
+    "status": "Closed",
+    "date_added": "2026-10-07"
+  },
+  {
+    "title": "2027 Summer Intern, MS/PhD, Perception, Robotics",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8227633",
+    "company": "Waymo",
+    "location": "Mountain View, CA, USA",
     "status": "Closed",
     "date_added": "2026-10-07"
   },
