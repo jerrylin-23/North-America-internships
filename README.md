@@ -1,8 +1,8 @@
 # 🍁 North America Tech Internships & Co-ops (Rolling)
 
 [![Scraper Status](https://img.shields.io/badge/scraper-automated-blueviolet?style=flat-square)](https://github.com/jerrylin-23/2027-canada-internships/actions)
-[![Active Postings](https://img.shields.io/badge/active%20postings-1021-green?style=flat-square)](#-active-postings-1021)
-[![Last Scanned](https://img.shields.io/badge/last%20scanned-2026-12-08-blue?style=flat-square)](https://github.com/jerrylin-23/2027-canada-internships)
+[![Active Postings](https://img.shields.io/badge/active%20postings-1019-green?style=flat-square)](#-active-postings-1019)
+[![Last Scanned](https://img.shields.io/badge/last%20scanned-2026-12-09-blue?style=flat-square)](https://github.com/jerrylin-23/2027-canada-internships)
 [![GitHub stars](https://img.shields.io/github/stars/jerrylin-23/2027-canada-internships?style=social)](https://github.com/jerrylin-23/2027-canada-internships/stargazers)
 
 An automated repository tracking Software Engineering (SWE), Machine Learning (ML), Data Science (DS), Quantitative Research/Trading, and Product Management internships & co-ops in Canada and the United States (Rolling & Year-Round).
@@ -12,10 +12,12 @@ An automated repository tracking Software Engineering (SWE), Machine Learning (M
 
 ---
 
-## 📈 Active Postings (1021)
+## 📈 Active Postings (1019)
 
 | Company | Role | Location | Status | Link | Date Added |
 |---------|------|----------|--------|------|------------|
+| **Amazon** | Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev | `Seattle, Washington, USA` | 🟢 Active | [Apply ↗](https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev) | 2026-12-09 |
+| **Lucid Motors** | Intern, Supplier Industrialization Engineer, Summer 2027  | `Southfield, MI` | 🟢 Active | [Apply ↗](https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007) | 2026-12-09 |
 | **Amazon** | Software Engineering Intern | `San Francisco, California, USA` | 🟢 Active | [Apply ↗](https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern) | 2026-12-08 |
 | **Amazon** | Software Engineering Intern | `San Francisco, California, USA` | 🟢 Active | [Apply ↗](https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern) | 2026-12-08 |
 | **Amazon** | Software Engineering Intern | `San Francisco, California, USA` | 🟢 Active | [Apply ↗](https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern) | 2026-12-08 |
@@ -71,8 +73,6 @@ An automated repository tracking Software Engineering (SWE), Machine Learning (M
 | **Rivian and Volkswagen Group Technologies** | Data Engineering Intern - AI & Analytics (May/June - December 2027) | `Palo Alto, California` | 🟢 Active | [Apply ↗](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) | 2026-12-04 |
 | **Rivian and Volkswagen Group Technologies** | Data Engineering Intern - AI & Analytics (May - December 2027) | `Toronto, Ontario` | 🟢 Active | [Apply ↗](https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083) | 2026-12-04 |
 | **Rivian and Volkswagen Group Technologies** | Mechanical Lab Engineering Intern (May/June - December 2027) | `Palo Alto, California` | 🟢 Active | [Apply ↗](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61) | 2026-12-04 |
-| **Spotify** | 2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City) | `New York, NY` | 🟢 Active | [Apply ↗](https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56) | 2026-12-04 |
-| **Spotify** | 2027 Summer Internship, Research Scientist - PhD, Personalization (New York City) | `New York, NY` | 🟢 Active | [Apply ↗](https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94) | 2026-12-04 |
 | **Western Digital** | Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer | `Fremont, CA, United States` | 🟢 Active | [Apply ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165094193) | 2026-12-04 |
 | **Bosch** | AI Research Intern | `Pittsburgh, PA, United States` | 🟢 Active | [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000164843655) | 2026-12-02 |
 | **Amazon** | Software Dev Engineer Intern | `San Jose, San Jose, CRI` | 🟢 Active | [Apply ↗](https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) | 2026-12-01 |
@@ -507,8 +507,6 @@ An automated repository tracking Software Engineering (SWE), Machine Learning (M
 | **Meta** | Research Scientist Intern, Audio User Experience (PhD) | `Redmond, WA` | 🟢 Active | [Apply ↗](https://www.metacareers.com/jobs/1736386761384394/) | 2026-10-19 |
 | **Meta** | Thermal Engineer Intern | `Redmond, WA` | 🟢 Active | [Apply ↗](https://www.metacareers.com/jobs/1866779221408793/) | 2026-10-19 |
 | **Meta** | Research Scientist Intern, Robotics Hardware (PhD) | `Redmond, WA` | 🟢 Active | [Apply ↗](https://www.metacareers.com/jobs/2105411693413958/) | 2026-10-19 |
-| **Patreon** | Software Engineering Intern - Summer 2027 | `San Francisco` | 🟢 Active | [Apply ↗](https://jobs.ashbyhq.com/patreon/cefe07ab-ba4f-48cc-86b9-a88b1859a95c) | 2026-10-19 |
-| **Patreon** | Software Engineering Intern - Summer 2027 | `San Francisco` | 🟢 Active | [Apply ↗](https://jobs.ashbyhq.com/patreon/71f644bc-0873-4d62-a599-bd64405d6587) | 2026-10-19 |
 | **Point72** | Quantitative Developer Intern | `New York` | 🟢 Active | [Apply ↗](https://boards.greenhouse.io/point72/jobs/7609197002?gh_jid=7609197002) | 2026-10-19 |
 | **Scale AI** | Machine Learning Research Intern (Summer 2027) | `New York, NY; San Francisco, CA` | 🟢 Active | [Apply ↗](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) | 2026-10-19 |
 | **Waymo** | 2027 Summer Intern, PhD, Machine Learning - Simulation & Closed-Loop Training | `Mountain View, California, United States` | 🟢 Active | [Apply ↗](https://careers.withwaymo.com/jobs?gh_jid=8283558) | 2026-10-19 |
@@ -1054,10 +1052,12 @@ Amazon, Meta and NVIDIA are now scraped, so their live roles appear in the table
 
 ---
 
-## 🔒 Closed Postings (1102)
+## 🔒 Closed Postings (1106)
 
 | Company | Role | Location | Status | Link | Date Added |
 |---------|------|----------|--------|------|------------|
+| **Spotify** | 2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City) | `New York, NY` | 🔴 Closed | [Link ↗](https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56) | 2026-12-04 |
+| **Spotify** | 2027 Summer Internship, Research Scientist - PhD, Personalization (New York City) | `New York, NY` | 🔴 Closed | [Link ↗](https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94) | 2026-12-04 |
 | **Intuitive** | Manufacturing & Label Engineering Intern | `Sunnyvale, CA, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/Intuitive/744000164669499) | 2026-12-02 |
 | **Intuitive** | Data Science & Analytics Engineering Intern | `Sunnyvale, CA, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/Intuitive/744000164668224) | 2026-12-02 |
 | **Intuitive** | AI Solutions Engineering Intern, Global Operations | `Sunnyvale, CA, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/Intuitive/744000164668000) | 2026-12-02 |
@@ -1284,6 +1284,8 @@ Amazon, Meta and NVIDIA are now scraped, so their live roles appear in the table
 | **Intel** | Cloud Analytics - Application PhD Intern | `US, Oregon, Hillsboro` | 🔴 Closed | [Link ↗](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Cloud-Analytics---Application-PhD-Intern_JR0288170) | 2026-10-19 |
 | **Marvell** | AI Data Science Intern, MS - Summer 2027 | `Santa Clara, CA` | 🔴 Closed | [Link ↗](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/AI-Data-Science-Intern--MS---Summer-2027_2603846-1) | 2026-10-19 |
 | **Meta** | Research Scientist Intern, 3D-grounded Generalist Model for Robotics (PhD) | `Redmond, WA` | 🔴 Closed | [Link ↗](https://www.metacareers.com/jobs/2267351860492630/) | 2026-10-19 |
+| **Patreon** | Software Engineering Intern - Summer 2027 | `San Francisco` | 🔴 Closed | [Link ↗](https://jobs.ashbyhq.com/patreon/cefe07ab-ba4f-48cc-86b9-a88b1859a95c) | 2026-10-19 |
+| **Patreon** | Software Engineering Intern - Summer 2027 | `San Francisco` | 🔴 Closed | [Link ↗](https://jobs.ashbyhq.com/patreon/71f644bc-0873-4d62-a599-bd64405d6587) | 2026-10-19 |
 | **Waymo** | 2027 Summer Intern, PhD, Research, Perception Foundation Models | `Mountain View, CA, USA` | 🔴 Closed | [Link ↗](https://careers.withwaymo.com/jobs?gh_jid=8301804) | 2026-10-19 |
 | **D2L** | Software Developer - Winter 2027 Co-op - Custom Development Services | `Kitchener, ON` | 🔴 Closed | [Link ↗](https://www.d2l.com/careers/jobs/?job_id=8289767&gh_jid=8289767) | 2026-10-16 |
 | **Microsoft** | Research Intern - Gray Systems Lab (GSL) | `United States, Washington, Redmond; United States, California, Mountain View` | 🔴 Closed | [Link ↗](https://apply.careers.microsoft.com/careers/job/1970393557041730) | 2026-10-16 |

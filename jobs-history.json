@@ -1,5 +1,21 @@
 [
   {
+    "title": "Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
+    "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
+    "company": "Amazon",
+    "location": "Seattle, Washington, USA",
+    "status": "Active",
+    "date_added": "2026-12-09"
+  },
+  {
+    "title": "Intern, Supplier Industrialization Engineer, Summer 2027 ",
+    "url": "https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007",
+    "company": "Lucid Motors",
+    "location": "Southfield, MI",
+    "status": "Active",
+    "date_added": "2026-12-09"
+  },
+  {
     "title": "Software Engineering Intern",
     "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
     "company": "Amazon",
@@ -436,22 +452,6 @@
     "url": "https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61",
     "company": "Rivian and Volkswagen Group Technologies",
     "location": "Palo Alto, California",
-    "status": "Active",
-    "date_added": "2026-12-04"
-  },
-  {
-    "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
-    "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56",
-    "company": "Spotify",
-    "location": "New York, NY",
-    "status": "Active",
-    "date_added": "2026-12-04"
-  },
-  {
-    "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)",
-    "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
-    "company": "Spotify",
-    "location": "New York, NY",
     "status": "Active",
     "date_added": "2026-12-04"
   },
@@ -3924,22 +3924,6 @@
     "url": "https://www.metacareers.com/jobs/2105411693413958/",
     "company": "Meta",
     "location": "Redmond, WA",
-    "status": "Active",
-    "date_added": "2026-10-19"
-  },
-  {
-    "title": "Software Engineering Intern - Summer 2027",
-    "url": "https://jobs.ashbyhq.com/patreon/cefe07ab-ba4f-48cc-86b9-a88b1859a95c",
-    "company": "Patreon",
-    "location": "San Francisco",
-    "status": "Active",
-    "date_added": "2026-10-19"
-  },
-  {
-    "title": "Software Engineering Intern - Summer 2027",
-    "url": "https://jobs.ashbyhq.com/patreon/71f644bc-0873-4d62-a599-bd64405d6587",
-    "company": "Patreon",
-    "location": "San Francisco",
     "status": "Active",
     "date_added": "2026-10-19"
   },
@@ -8168,6 +8152,22 @@
     "date_added": "2026-06-17"
   },
   {
+    "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
+    "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56",
+    "company": "Spotify",
+    "location": "New York, NY",
+    "status": "Closed",
+    "date_added": "2026-12-04"
+  },
+  {
+    "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)",
+    "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+    "company": "Spotify",
+    "location": "New York, NY",
+    "status": "Closed",
+    "date_added": "2026-12-04"
+  },
+  {
     "title": "Manufacturing & Label Engineering Intern",
     "url": "https://jobs.smartrecruiters.com/Intuitive/744000164669499",
     "company": "Intuitive",
@@ -9972,6 +9972,22 @@
     "url": "https://www.metacareers.com/jobs/2267351860492630/",
     "company": "Meta",
     "location": "Redmond, WA",
+    "status": "Closed",
+    "date_added": "2026-10-19"
+  },
+  {
+    "title": "Software Engineering Intern - Summer 2027",
+    "url": "https://jobs.ashbyhq.com/patreon/cefe07ab-ba4f-48cc-86b9-a88b1859a95c",
+    "company": "Patreon",
+    "location": "San Francisco",
+    "status": "Closed",
+    "date_added": "2026-10-19"
+  },
+  {
+    "title": "Software Engineering Intern - Summer 2027",
+    "url": "https://jobs.ashbyhq.com/patreon/71f644bc-0873-4d62-a599-bd64405d6587",
+    "company": "Patreon",
+    "location": "San Francisco",
     "status": "Closed",
     "date_added": "2026-10-19"
   },
