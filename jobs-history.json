@@ -1,5 +1,37 @@
 [
   {
+    "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
+    "company": "Microsoft",
+    "location": "United States, California, Mountain View; United States, Washington, Redmond",
+    "status": "Active",
+    "date_added": "2026-12-13"
+  },
+  {
+    "title": "Research Intern - OneDrive and SharePoint",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
+    "status": "Active",
+    "date_added": "2026-12-13"
+  },
+  {
+    "title": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
+    "status": "Active",
+    "date_added": "2026-12-13"
+  },
+  {
+    "title": "Research Intern - Quantum Error Correction",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
+    "status": "Active",
+    "date_added": "2026-12-13"
+  },
+  {
     "title": "Associate Engagement Manager Intern- National Security, AWS Professional Services",
     "url": "https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services",
     "company": "Amazon",
@@ -496,14 +528,6 @@
     "date_added": "2026-12-04"
   },
   {
-    "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
-    "status": "Active",
-    "date_added": "2026-12-04"
-  },
-  {
     "title": "Research Intern - Cryptography",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
     "company": "Microsoft",
@@ -532,14 +556,6 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
     "company": "Microsoft",
     "location": "United States, Washington, Redmond",
-    "status": "Active",
-    "date_added": "2026-12-04"
-  },
-  {
-    "title": "Research Intern - Mind Gliders",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond; United States, Massachusetts, Cambridge",
     "status": "Active",
     "date_added": "2026-12-04"
   },
@@ -2456,14 +2472,6 @@
     "date_added": "2026-11-05"
   },
   {
-    "title": "Research Intern - Research in Software Engineering, ML Systems, Agents",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
-    "status": "Active",
-    "date_added": "2026-11-05"
-  },
-  {
     "title": "Software Engineer, Internship - Sovereign AI Systems",
     "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
     "company": "Palantir",
@@ -4124,14 +4132,6 @@
     "url": "https://www.metacareers.com/jobs/1624891432439039/",
     "company": "Meta",
     "location": "Sunnyvale, CA",
-    "status": "Active",
-    "date_added": "2026-10-15"
-  },
-  {
-    "title": "Research Intern - Interactive Multimodal Futures Group (Situated, Social & Ubiquitous Computing)",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041012",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
     "status": "Active",
     "date_added": "2026-10-15"
   },
@@ -8136,6 +8136,22 @@
     "date_added": "2026-12-04"
   },
   {
+    "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
+    "status": "Closed",
+    "date_added": "2026-12-04"
+  },
+  {
+    "title": "Research Intern - Mind Gliders",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond; United States, Massachusetts, Cambridge",
+    "status": "Closed",
+    "date_added": "2026-12-04"
+  },
+  {
     "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
     "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56",
     "company": "Spotify",
@@ -8924,6 +8940,14 @@
     "url": "https://www.metacareers.com/jobs/2111078129773109/",
     "company": "Meta",
     "location": "Bellevue, WA",
+    "status": "Closed",
+    "date_added": "2026-11-05"
+  },
+  {
+    "title": "Research Intern - Research in Software Engineering, ML Systems, Agents",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
     "status": "Closed",
     "date_added": "2026-11-05"
   },
@@ -10148,6 +10172,14 @@
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineering-PhD-Intern-New-2027_JR0288076",
     "company": "Intel",
     "location": "US, Oregon, Hillsboro",
+    "status": "Closed",
+    "date_added": "2026-10-15"
+  },
+  {
+    "title": "Research Intern - Interactive Multimodal Futures Group (Situated, Social & Ubiquitous Computing)",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041012",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
     "status": "Closed",
     "date_added": "2026-10-15"
   },
