@@ -5640,14 +5640,6 @@
     "date_added": "2026-09-22"
   },
   {
-    "title": "2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8221795",
-    "company": "Waymo",
-    "location": "Mountain View, California, USA",
-    "status": "Active",
-    "date_added": "2026-09-22"
-  },
-  {
     "title": "2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8221851",
     "company": "Waymo",
@@ -6538,14 +6530,6 @@
   {
     "title": "Mechanical Engineer Intern (Summer 2027)",
     "url": "https://jobs.ashbyhq.com/saronic/f52ae6eb-7eba-4c64-97c7-57e2a234e088",
-    "company": "Saronic",
-    "location": "Austin, TX",
-    "status": "Active",
-    "date_added": "2026-09-20"
-  },
-  {
-    "title": "Forward Deployed Engineer Intern (Summer 2027)",
-    "url": "https://jobs.ashbyhq.com/saronic/cffe4bc2-5f34-45bf-904d-e9a6c8a8e5ce",
     "company": "Saronic",
     "location": "Austin, TX",
     "status": "Active",
@@ -12120,6 +12104,14 @@
     "date_added": "2026-09-22"
   },
   {
+    "title": "2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8221795",
+    "company": "Waymo",
+    "location": "Mountain View, California, USA",
+    "status": "Closed",
+    "date_added": "2026-09-22"
+  },
+  {
     "title": "2027 Summer Intern, BS/MS, Embedded, Software Engineer",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8221198",
     "company": "Waymo",
@@ -13228,6 +13220,14 @@
     "url": "https://www.samsara.com/company/careers/roles/8082091?gh_jid=8082091",
     "company": "Samsara",
     "location": "San Francisco - SF9",
+    "status": "Closed",
+    "date_added": "2026-09-20"
+  },
+  {
+    "title": "Forward Deployed Engineer Intern (Summer 2027)",
+    "url": "https://jobs.ashbyhq.com/saronic/cffe4bc2-5f34-45bf-904d-e9a6c8a8e5ce",
+    "company": "Saronic",
+    "location": "Austin, TX",
     "status": "Closed",
     "date_added": "2026-09-20"
   },
