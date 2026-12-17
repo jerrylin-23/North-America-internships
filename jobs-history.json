@@ -1,5 +1,13 @@
 [
   {
+    "title": "Embedded Software Engineering Intern [Summer 2027]",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
+    "company": "Figure AI",
+    "location": "San Jose, CA",
+    "status": "Active",
+    "date_added": "2026-12-17"
+  },
+  {
     "title": "Software Engineering Intern",
     "url": "https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern",
     "company": "Amazon",
@@ -4264,14 +4272,6 @@
     "date_added": "2026-10-14"
   },
   {
-    "title": "Embedded Software Engineering Intern [Winter 2027]",
-    "url": "https://job-boards.greenhouse.io/figureai/jobs/4722086006",
-    "company": "Figure AI",
-    "location": "San Jose, CA",
-    "status": "Active",
-    "date_added": "2026-10-14"
-  },
-  {
     "title": "Module Engineer PhD Intern New 2027",
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951",
     "company": "Intel",
@@ -6840,14 +6840,6 @@
     "date_added": "2026-09-20"
   },
   {
-    "title": "Data Analytics Intern (Summer 2027)",
-    "url": "https://www.zipline.com/open-roles/7990632003?gh_jid=7990632003",
-    "company": "Zipline",
-    "location": "South San Francisco, California, USA",
-    "status": "Active",
-    "date_added": "2026-09-20"
-  },
-  {
     "title": "Mechanical Engineer Intern (Summer 2027)",
     "url": "https://www.zipline.com/open-roles/7866071003?gh_jid=7866071003",
     "company": "Zipline",
@@ -6884,14 +6876,6 @@
     "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
     "company": "Lyft",
     "location": "San Francisco, CA",
-    "status": "Active",
-    "date_added": "2026-09-18"
-  },
-  {
-    "title": "Software Engineer Intern, Backend (Summer 2027 - Toronto)",
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
-    "company": "Lyft",
-    "location": "Toronto, Canada",
     "status": "Active",
     "date_added": "2026-09-18"
   },
@@ -10252,6 +10236,14 @@
     "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/ASIC-Design-Engineer-I--Intern----United-States_2027790",
     "company": "Cisco",
     "location": "San Jose, California, US",
+    "status": "Closed",
+    "date_added": "2026-10-14"
+  },
+  {
+    "title": "Embedded Software Engineering Intern [Winter 2027]",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4722086006",
+    "company": "Figure AI",
+    "location": "San Jose, CA",
     "status": "Closed",
     "date_added": "2026-10-14"
   },
@@ -13680,6 +13672,14 @@
     "date_added": "2026-09-20"
   },
   {
+    "title": "Data Analytics Intern (Summer 2027)",
+    "url": "https://www.zipline.com/open-roles/7990632003?gh_jid=7990632003",
+    "company": "Zipline",
+    "location": "South San Francisco, California, USA",
+    "status": "Closed",
+    "date_added": "2026-09-20"
+  },
+  {
     "title": "System Test Automation Intern (Spring 2027)",
     "url": "https://www.zipline.com/open-roles/7893946003?gh_jid=7893946003",
     "company": "Zipline",
@@ -14036,6 +14036,14 @@
     "url": "https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-internship-summer-2027-usa",
     "company": "Amazon",
     "location": "Seattle, Washington, USA",
+    "status": "Closed",
+    "date_added": "2026-09-18"
+  },
+  {
+    "title": "Software Engineer Intern, Backend (Summer 2027 - Toronto)",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
+    "company": "Lyft",
+    "location": "Toronto, Canada",
     "status": "Closed",
     "date_added": "2026-09-18"
   },
