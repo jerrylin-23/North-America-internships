@@ -1,5 +1,37 @@
 [
   {
+    "title": "Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)",
+    "url": "https://www.metacareers.com/jobs/1559676779328422/",
+    "company": "Meta",
+    "location": "Burlingame, CA",
+    "status": "Active",
+    "date_added": "2026-12-18"
+  },
+  {
+    "title": "Internet Measurement Research Intern - OpenConnect Edge & Traffic Control,  Summer 2027",
+    "url": "https://explore.jobs.netflix.net/careers/job/790320171999",
+    "company": "Netflix",
+    "location": "Los Gatos, California, United States of America",
+    "status": "Active",
+    "date_added": "2026-12-18"
+  },
+  {
+    "title": "Video Algorithms & Media Systems Intern, Spring/Summer 2027",
+    "url": "https://explore.jobs.netflix.net/careers/job/790320138886",
+    "company": "Netflix",
+    "location": "Los Gatos, California, United States of America",
+    "status": "Active",
+    "date_added": "2026-12-18"
+  },
+  {
+    "title": "[2027] Analytics Data Product Intern",
+    "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "status": "Active",
+    "date_added": "2026-12-18"
+  },
+  {
     "title": "Embedded Software Engineering Intern [Summer 2027]",
     "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
     "company": "Figure AI",
@@ -2496,10 +2528,10 @@
     "date_added": "2026-11-06"
   },
   {
-    "title": "Software Engineering Intern, Frontend (Summer 2027)",
+    "title": "Software Engineering Intern, Full Stack (Summer 2027)",
     "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
     "company": "Notion",
-    "location": "New York, New York",
+    "location": "San Francisco, California",
     "status": "Active",
     "date_added": "2026-11-06"
   },
@@ -3398,14 +3430,6 @@
     "location": "Phoenix, Arizona, United States",
     "status": "Active",
     "date_added": "2026-10-26"
-  },
-  {
-    "title": "Developer Productivity Intern [Winter 2027]",
-    "url": "https://job-boards.greenhouse.io/figureai/jobs/4724521006",
-    "company": "Figure AI",
-    "location": "San Jose, CA",
-    "status": "Active",
-    "date_added": "2026-10-24"
   },
   {
     "title": "Research Intern - Algorithms Group: Theory",
@@ -5200,14 +5224,6 @@
     "date_added": "2026-10-01"
   },
   {
-    "title": "RF Hardware Intern (Winter 2027)",
-    "url": "https://job-boards.greenhouse.io/astranis/jobs/4708417006",
-    "company": "Astranis",
-    "location": "San Francisco",
-    "status": "Active",
-    "date_added": "2026-10-01"
-  },
-  {
     "title": "Factory Automation Engineering Intern - New Grad Opportunity",
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152918940",
     "company": "Bosch",
@@ -5632,14 +5648,6 @@
     "date_added": "2026-09-23"
   },
   {
-    "title": "Software Engineer, Public Sector - New Grad",
-    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
-    "company": "Scale AI",
-    "location": "San Francisco, CA",
-    "status": "Active",
-    "date_added": "2026-09-23"
-  },
-  {
     "title": "Software Engineer - New Grad",
     "url": "https://seatgeek.com/jobs/8227548?gh_jid=8227548",
     "company": "SeatGeek",
@@ -5708,14 +5716,6 @@
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8221851",
     "company": "Waymo",
     "location": "Mountain View, California, USA",
-    "status": "Active",
-    "date_added": "2026-09-22"
-  },
-  {
-    "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
-    "company": "Waymo",
-    "location": "San Francisco, CA, USA",
     "status": "Active",
     "date_added": "2026-09-22"
   },
@@ -7280,14 +7280,6 @@
     "date_added": "2026-09-05"
   },
   {
-    "title": "Software Engineering Intern (Summer 2027) ",
-    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
-    "company": "Scale AI",
-    "location": "San Francisco, CA",
-    "status": "Active",
-    "date_added": "2026-09-05"
-  },
-  {
     "title": "Software Engineer - New Grad",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
     "company": "Scale AI",
@@ -7776,7 +7768,7 @@
     "date_added": "2026-07-11"
   },
   {
-    "title": "Privacy & Civil Liberties Engineer - New Grad",
+    "title": "Software Engineer, New Grad - Privacy & Civil Liberties Engineering",
     "url": "https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90",
     "company": "Palantir",
     "location": "New York, NY",
@@ -9568,6 +9560,14 @@
     "date_added": "2026-10-26"
   },
   {
+    "title": "Developer Productivity Intern [Winter 2027]",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4724521006",
+    "company": "Figure AI",
+    "location": "San Jose, CA",
+    "status": "Closed",
+    "date_added": "2026-10-24"
+  },
+  {
     "title": "Research Scientist Intern, Policy Learning for Robotics (PhD)",
     "url": "https://www.metacareers.com/jobs/2554989011673624/",
     "company": "Meta",
@@ -11208,6 +11208,14 @@
     "date_added": "2026-10-02"
   },
   {
+    "title": "RF Hardware Intern (Winter 2027)",
+    "url": "https://job-boards.greenhouse.io/astranis/jobs/4708417006",
+    "company": "Astranis",
+    "location": "San Francisco",
+    "status": "Closed",
+    "date_added": "2026-10-01"
+  },
+  {
     "title": "RF Hardware Intern (Summer 2027)",
     "url": "https://job-boards.greenhouse.io/astranis/jobs/4708436006",
     "company": "Astranis",
@@ -12056,6 +12064,14 @@
     "date_added": "2026-09-23"
   },
   {
+    "title": "Software Engineer, Public Sector - New Grad",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
+    "company": "Scale AI",
+    "location": "San Francisco, CA",
+    "status": "Closed",
+    "date_added": "2026-09-23"
+  },
+  {
     "title": "Software Engineer - Internship",
     "url": "https://seatgeek.com/jobs/8227553?gh_jid=8227553",
     "company": "SeatGeek",
@@ -12164,6 +12180,14 @@
     "url": "https://jobs.lever.co/shieldai/da54c482-fe62-4f60-98b1-55ac0b82b3bc",
     "company": "Shield AI",
     "location": "Seattle, Washington",
+    "status": "Closed",
+    "date_added": "2026-09-22"
+  },
+  {
+    "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
+    "company": "Waymo",
+    "location": "San Francisco, CA, USA",
     "status": "Closed",
     "date_added": "2026-09-22"
   },
@@ -14900,6 +14924,14 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/China-Beijing/AI-Developer-Technology-Engineering-Intern---2027_JR2024818",
     "company": "NVIDIA",
     "location": "3 Locations",
+    "status": "Closed",
+    "date_added": "2026-09-05"
+  },
+  {
+    "title": "Software Engineering Intern (Summer 2027) ",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
+    "company": "Scale AI",
+    "location": "San Francisco, CA",
     "status": "Closed",
     "date_added": "2026-09-05"
   },
