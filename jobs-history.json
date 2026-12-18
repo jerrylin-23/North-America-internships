@@ -760,14 +760,6 @@
     "date_added": "2026-12-04"
   },
   {
-    "title": "Research Scientist Intern, Agentic Robot Policy (PhD)",
-    "url": "https://www.metacareers.com/jobs/2145755106044175/",
-    "company": "Meta",
-    "location": "Redmond, WA",
-    "status": "Active",
-    "date_added": "2026-12-04"
-  },
-  {
     "title": "Research Intern - AI-Assisted Hardware Design and Security",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
     "company": "Microsoft",
@@ -3584,14 +3576,6 @@
     "date_added": "2026-10-22"
   },
   {
-    "title": "Mechanical Engineering Intern",
-    "url": "https://www.metacareers.com/jobs/1600772061108369/",
-    "company": "Meta",
-    "location": "Menlo Park, CA",
-    "status": "Active",
-    "date_added": "2026-10-22"
-  },
-  {
     "title": "Research Scientist Intern, MSL Agents (PhD)",
     "url": "https://www.metacareers.com/jobs/1136354555738164/",
     "company": "Meta",
@@ -4188,14 +4172,6 @@
     "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705-2",
     "company": "KLA",
     "location": "Ann Arbor, MI",
-    "status": "Active",
-    "date_added": "2026-10-16"
-  },
-  {
-    "title": "Production Systems Engineering Intern",
-    "url": "https://www.metacareers.com/jobs/4536253699919879/",
-    "company": "Meta",
-    "location": "Menlo Park, CA",
     "status": "Active",
     "date_added": "2026-10-16"
   },
@@ -7592,14 +7568,6 @@
     "date_added": "2026-07-29"
   },
   {
-    "title": "Intern Quant Researcher",
-    "url": "https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853",
-    "company": "Squarepoint Capital",
-    "location": "London, Paris, New York, Singapore, Hong Kong",
-    "status": "Active",
-    "date_added": "2026-07-27"
-  },
-  {
     "title": "Quantitative Development & Strategy Intern, Summer 2027",
     "url": "https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481",
     "company": "Akuna Capital",
@@ -8046,6 +8014,14 @@
     "location": "Seattle, WA",
     "status": "Closed",
     "date_added": "2026-12-07"
+  },
+  {
+    "title": "Research Scientist Intern, Agentic Robot Policy (PhD)",
+    "url": "https://www.metacareers.com/jobs/2145755106044175/",
+    "company": "Meta",
+    "location": "Redmond, WA",
+    "status": "Closed",
+    "date_added": "2026-12-04"
   },
   {
     "title": "Research Scientist Intern, Robotics Sim-to-Real Learning (PhD)",
@@ -9792,6 +9768,14 @@
     "date_added": "2026-10-22"
   },
   {
+    "title": "Mechanical Engineering Intern",
+    "url": "https://www.metacareers.com/jobs/1600772061108369/",
+    "company": "Meta",
+    "location": "Menlo Park, CA",
+    "status": "Closed",
+    "date_added": "2026-10-22"
+  },
+  {
     "title": "Research Scientist Intern, FAIR Chemistry",
     "url": "https://www.metacareers.com/jobs/2162858564439476/",
     "company": "Meta",
@@ -10124,6 +10108,14 @@
     "url": "https://www.d2l.com/careers/jobs/?job_id=8289767&gh_jid=8289767",
     "company": "D2L",
     "location": "Kitchener, ON",
+    "status": "Closed",
+    "date_added": "2026-10-16"
+  },
+  {
+    "title": "Production Systems Engineering Intern",
+    "url": "https://www.metacareers.com/jobs/4536253699919879/",
+    "company": "Meta",
+    "location": "Menlo Park, CA",
     "status": "Closed",
     "date_added": "2026-10-16"
   },
@@ -15918,6 +15910,14 @@
     "location": "US, Oregon, Hillsboro",
     "status": "Closed",
     "date_added": "2026-07-28"
+  },
+  {
+    "title": "Intern Quant Researcher",
+    "url": "https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853",
+    "company": "Squarepoint Capital",
+    "location": "London, Paris, New York, Singapore, Hong Kong",
+    "status": "Closed",
+    "date_added": "2026-07-27"
   },
   {
     "title": "Quantitative Research Intern, Summer 2027",
