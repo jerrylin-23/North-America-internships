@@ -1,5 +1,13 @@
 [
   {
+    "title": "Product Management Intern (Identity Resilience), Summer 2027",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140",
+    "company": "Rubrik",
+    "location": "Palo Alto, CA",
+    "status": "Active",
+    "date_added": "2026-12-19"
+  },
+  {
     "title": "Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)",
     "url": "https://www.metacareers.com/jobs/1559676779328422/",
     "company": "Meta",
@@ -424,14 +432,6 @@
     "date_added": "2026-12-11"
   },
   {
-    "title": "Robotics - Software Development Engineer Intern",
-    "url": "https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
-    "company": "Amazon",
-    "location": "Toronto, Ontario, CAN",
-    "status": "Active",
-    "date_added": "2026-12-10"
-  },
-  {
     "title": "Scalable Firmware Update Systems Intern",
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166268159",
     "company": "Bosch",
@@ -484,14 +484,6 @@
     "url": "https://www.metacareers.com/jobs/1510227117690776/",
     "company": "Meta",
     "location": "Redmond, WA",
-    "status": "Active",
-    "date_added": "2026-12-10"
-  },
-  {
-    "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
-    "company": "Waymo",
-    "location": "Mountain View, California, United States",
     "status": "Active",
     "date_added": "2026-12-10"
   },
@@ -946,14 +938,6 @@
   {
     "title": "Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools",
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164349935",
-    "company": "Bosch",
-    "location": "Atlanta, GA, United States",
-    "status": "Active",
-    "date_added": "2026-12-01"
-  },
-  {
-    "title": "Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164350259",
     "company": "Bosch",
     "location": "Atlanta, GA, United States",
     "status": "Active",
@@ -2228,14 +2212,6 @@
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-OR-Beaverton/Mechatronics-Engineering-Intern_R268831",
     "company": "Analog Devices",
     "location": "US, OR, Beaverton",
-    "status": "Active",
-    "date_added": "2026-11-10"
-  },
-  {
-    "title": "2027 New Grad Information Security Engineer",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5270839007?gh_jid=5270839007",
-    "company": "Anduril",
-    "location": "Costa Mesa, California, United States",
     "status": "Active",
     "date_added": "2026-11-10"
   },
@@ -4796,14 +4772,6 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557027326",
     "company": "Microsoft",
     "location": "United States, Washington, Redmond",
-    "status": "Active",
-    "date_added": "2026-10-08"
-  },
-  {
-    "title": "Solutions Engineer Intern 2027 (USA)",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214788",
-    "company": "Pinterest",
-    "location": "San Francisco, CA, US; Remote, US",
     "status": "Active",
     "date_added": "2026-10-08"
   },
@@ -7976,6 +7944,22 @@
     "date_added": "2026-12-11"
   },
   {
+    "title": "Robotics - Software Development Engineer Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
+    "company": "Amazon",
+    "location": "Toronto, Ontario, CAN",
+    "status": "Closed",
+    "date_added": "2026-12-10"
+  },
+  {
+    "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+    "company": "Waymo",
+    "location": "Mountain View, California, United States",
+    "status": "Closed",
+    "date_added": "2026-12-10"
+  },
+  {
     "title": "Mechanical Engineering Intern – Intuitive Foundation",
     "url": "https://jobs.smartrecruiters.com/Intuitive/744000166040699",
     "company": "Intuitive",
@@ -8094,6 +8078,14 @@
     "location": "Sunnyvale, CA, United States",
     "status": "Closed",
     "date_added": "2026-12-02"
+  },
+  {
+    "title": "Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164350259",
+    "company": "Bosch",
+    "location": "Atlanta, GA, United States",
+    "status": "Closed",
+    "date_added": "2026-12-01"
   },
   {
     "title": "Creative Intern - AI + Automation - Summer 2027 - Diablo Tools",
@@ -8668,6 +8660,14 @@
     "url": "https://www.amazon.jobs/en/jobs/10597379/software-development-engineer-intern-summer-2027",
     "company": "Amazon",
     "location": "Seattle, Washington, USA",
+    "status": "Closed",
+    "date_added": "2026-11-10"
+  },
+  {
+    "title": "2027 New Grad Information Security Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5270839007?gh_jid=5270839007",
+    "company": "Anduril",
+    "location": "Costa Mesa, California, United States",
     "status": "Closed",
     "date_added": "2026-11-10"
   },
@@ -10804,6 +10804,14 @@
     "url": "https://www.metacareers.com/jobs/1866862250969693/",
     "company": "Meta",
     "location": "Sunnyvale, CA",
+    "status": "Closed",
+    "date_added": "2026-10-08"
+  },
+  {
+    "title": "Solutions Engineer Intern 2027 (USA)",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214788",
+    "company": "Pinterest",
+    "location": "San Francisco, CA, US; Remote, US",
     "status": "Closed",
     "date_added": "2026-10-08"
   },
