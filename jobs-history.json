@@ -1,5 +1,21 @@
 [
   {
+    "title": "Research Scientist Intern, Soft Materials",
+    "url": "https://www.metacareers.com/jobs/1086502401129423/",
+    "company": "Meta",
+    "location": "Redmond, WA",
+    "status": "Active",
+    "date_added": "2026-12-21"
+  },
+  {
+    "title": "Research Intern - Algorithms for Inference Acceleration",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
+    "company": "Microsoft",
+    "location": "United States, California, Mountain View",
+    "status": "Active",
+    "date_added": "2026-12-21"
+  },
+  {
     "title": "Research Intern - AI Systems Architecture & Codesign",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
     "company": "Microsoft",
@@ -1394,14 +1410,6 @@
   {
     "title": "Intern - Electrical Engineer, RF Heating Systems - Spring 2027",
     "url": "https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0",
-    "company": "Commonwealth Fusion Systems",
-    "location": "Devens, MA",
-    "status": "Active",
-    "date_added": "2026-11-21"
-  },
-  {
-    "title": "Intern - Molten Salt Blanket Engineer - Summer 2027",
-    "url": "https://jobs.lever.co/cfsenergy/83ca56d7-f142-4ecc-af72-5484519eaf08",
     "company": "Commonwealth Fusion Systems",
     "location": "Devens, MA",
     "status": "Active",
@@ -3800,14 +3808,6 @@
     "date_added": "2026-10-21"
   },
   {
-    "title": "Research Intern, Audio Hardware (PhD)",
-    "url": "https://www.metacareers.com/jobs/1445807477756644/",
-    "company": "Meta",
-    "location": "Redmond, WA",
-    "status": "Active",
-    "date_added": "2026-10-21"
-  },
-  {
     "title": "Research Scientist Intern, Multimodal Learning for Robotics (PhD)",
     "url": "https://www.metacareers.com/jobs/1656954472496223/",
     "company": "Meta",
@@ -3818,6 +3818,14 @@
   {
     "title": "Research Intern - Extended Perception Interaction Cognition (EPIC)",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557043754",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
+    "status": "Active",
+    "date_added": "2026-10-21"
+  },
+  {
+    "title": "Research Intern - Algorithms Group: Generative Modeling",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557043740",
     "company": "Microsoft",
     "location": "United States, Washington, Redmond",
     "status": "Active",
@@ -4164,6 +4172,14 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
     "company": "Microsoft",
     "location": "United States, New York, New York; United States, Massachusetts, Cambridge",
+    "status": "Active",
+    "date_added": "2026-10-16"
+  },
+  {
+    "title": "Research Intern - Efficient AI Software Systems",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
     "status": "Active",
     "date_added": "2026-10-16"
   },
@@ -4548,6 +4564,14 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
     "company": "Microsoft",
     "location": "United States, Massachusetts, Cambridge",
+    "status": "Active",
+    "date_added": "2026-10-13"
+  },
+  {
+    "title": "Research Intern - Agentic Data Memory",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557040344",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
     "status": "Active",
     "date_added": "2026-10-13"
   },
@@ -4939,7 +4963,7 @@
     "title": "Data Scientist Intern - 2027",
     "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369",
     "company": "Hudson River Trading",
-    "location": "London, United Kingdom; New York, NY, United States",
+    "location": "New York, NY, United States",
     "status": "Active",
     "date_added": "2026-10-06"
   },
@@ -5212,38 +5236,6 @@
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217",
     "company": "Pinterest",
     "location": "Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US",
-    "status": "Active",
-    "date_added": "2026-10-01"
-  },
-  {
-    "title": "Data Analyst, Intern",
-    "url": "https://stripe.com/jobs/search?gh_jid=8194287",
-    "company": "Stripe",
-    "location": "Toronto",
-    "status": "Active",
-    "date_added": "2026-10-01"
-  },
-  {
-    "title": "Data Analyst, Intern",
-    "url": "https://stripe.com/jobs/search?gh_jid=8194291",
-    "company": "Stripe",
-    "location": "New York, Seattle, South San Francisco HQ",
-    "status": "Active",
-    "date_added": "2026-10-01"
-  },
-  {
-    "title": "PhD Data Scientist, Intern",
-    "url": "https://stripe.com/jobs/search?gh_jid=8194285",
-    "company": "Stripe",
-    "location": "Toronto",
-    "status": "Active",
-    "date_added": "2026-10-01"
-  },
-  {
-    "title": "PhD Data Scientist, Intern",
-    "url": "https://stripe.com/jobs/search?gh_jid=8194283",
-    "company": "Stripe",
-    "location": "New York, Seattle, South San Francisco HQ",
     "status": "Active",
     "date_added": "2026-10-01"
   },
@@ -5586,14 +5578,6 @@
   {
     "title": "Software Engineer Backend Intern (Summer 2027)",
     "url": "https://job-boards.greenhouse.io/astranis/jobs/4705214006",
-    "company": "Astranis",
-    "location": "San Francisco, CA",
-    "status": "Active",
-    "date_added": "2026-09-22"
-  },
-  {
-    "title": "Software Engineer - Enterprise Systems Intern (Summer 2027)",
-    "url": "https://job-boards.greenhouse.io/astranis/jobs/4705610006",
     "company": "Astranis",
     "location": "San Francisco, CA",
     "status": "Active",
@@ -8160,6 +8144,14 @@
     "date_added": "2026-11-21"
   },
   {
+    "title": "Intern - Molten Salt Blanket Engineer - Summer 2027",
+    "url": "https://jobs.lever.co/cfsenergy/83ca56d7-f142-4ecc-af72-5484519eaf08",
+    "company": "Commonwealth Fusion Systems",
+    "location": "Devens, MA",
+    "status": "Closed",
+    "date_added": "2026-11-21"
+  },
+  {
     "title": "Data Engineering Intern",
     "url": "https://jobs.smartrecruiters.com/Intuitive/744000162832659",
     "company": "Intuitive",
@@ -9808,6 +9800,14 @@
     "date_added": "2026-10-21"
   },
   {
+    "title": "Research Intern, Audio Hardware (PhD)",
+    "url": "https://www.metacareers.com/jobs/1445807477756644/",
+    "company": "Meta",
+    "location": "Redmond, WA",
+    "status": "Closed",
+    "date_added": "2026-10-21"
+  },
+  {
     "title": "Research Scientist Intern, Robot Foundation Models (PhD)",
     "url": "https://www.metacareers.com/jobs/27730225806654441/",
     "company": "Meta",
@@ -9828,14 +9828,6 @@
     "url": "https://www.metacareers.com/jobs/1078644001656413/",
     "company": "Meta",
     "location": "Menlo Park, CA",
-    "status": "Closed",
-    "date_added": "2026-10-21"
-  },
-  {
-    "title": "Research Intern - Algorithms Group: Generative Modeling",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557043740",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
     "status": "Closed",
     "date_added": "2026-10-21"
   },
@@ -10100,14 +10092,6 @@
     "url": "https://www.metacareers.com/jobs/4536253699919879/",
     "company": "Meta",
     "location": "Menlo Park, CA",
-    "status": "Closed",
-    "date_added": "2026-10-16"
-  },
-  {
-    "title": "Research Intern - Efficient AI Software Systems",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
     "status": "Closed",
     "date_added": "2026-10-16"
   },
@@ -10492,14 +10476,6 @@
     "url": "https://www.metacareers.com/jobs/1423159169992675/",
     "company": "Meta",
     "location": "Menlo Park, CA",
-    "status": "Closed",
-    "date_added": "2026-10-13"
-  },
-  {
-    "title": "Research Intern - Agentic Data Memory",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557040344",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
     "status": "Closed",
     "date_added": "2026-10-13"
   },
@@ -11472,6 +11448,38 @@
     "date_added": "2026-10-01"
   },
   {
+    "title": "Data Analyst, Intern",
+    "url": "https://stripe.com/jobs/search?gh_jid=8194287",
+    "company": "Stripe",
+    "location": "Toronto",
+    "status": "Closed",
+    "date_added": "2026-10-01"
+  },
+  {
+    "title": "Data Analyst, Intern",
+    "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+    "company": "Stripe",
+    "location": "New York, Seattle, South San Francisco HQ",
+    "status": "Closed",
+    "date_added": "2026-10-01"
+  },
+  {
+    "title": "PhD Data Scientist, Intern",
+    "url": "https://stripe.com/jobs/search?gh_jid=8194285",
+    "company": "Stripe",
+    "location": "Toronto",
+    "status": "Closed",
+    "date_added": "2026-10-01"
+  },
+  {
+    "title": "PhD Data Scientist, Intern",
+    "url": "https://stripe.com/jobs/search?gh_jid=8194283",
+    "company": "Stripe",
+    "location": "New York, Seattle, South San Francisco HQ",
+    "status": "Closed",
+    "date_added": "2026-10-01"
+  },
+  {
     "title": "Commercial Project Management & AI Innovation Intern",
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152706359",
     "company": "Bosch",
@@ -12134,6 +12142,14 @@
     "location": "South San Francisco, California, USA",
     "status": "Closed",
     "date_added": "2026-09-23"
+  },
+  {
+    "title": "Software Engineer - Enterprise Systems Intern (Summer 2027)",
+    "url": "https://job-boards.greenhouse.io/astranis/jobs/4705610006",
+    "company": "Astranis",
+    "location": "San Francisco, CA",
+    "status": "Closed",
+    "date_added": "2026-09-22"
   },
   {
     "title": "Associate Product Manager Intern, Summer 2027",
