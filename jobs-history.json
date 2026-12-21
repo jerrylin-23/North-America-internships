@@ -328,14 +328,6 @@
     "date_added": "2026-12-15"
   },
   {
-    "title": "Summer 2027 Intern - AI Builder",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1",
-    "company": "Salesforce",
-    "location": "New York - New York",
-    "status": "Active",
-    "date_added": "2026-12-15"
-  },
-  {
     "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
     "company": "Microsoft",
@@ -6944,14 +6936,6 @@
     "date_added": "2026-09-14"
   },
   {
-    "title": "Software Engineering Intern, Android (Summer 2027)",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
-    "company": "Robinhood",
-    "location": "Menlo Park, CA; New York, NY",
-    "status": "Active",
-    "date_added": "2026-09-14"
-  },
-  {
     "title": "ML Systems Software Development Engineer Intern, Annapurna Labs - 2027",
     "url": "https://www.amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
     "company": "Amazon",
@@ -7886,6 +7870,14 @@
     "location": "Montreal",
     "status": "Active",
     "date_added": "2026-06-17"
+  },
+  {
+    "title": "Summer 2027 Intern - AI Builder",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1",
+    "company": "Salesforce",
+    "location": "New York - New York",
+    "status": "Closed",
+    "date_added": "2026-12-15"
   },
   {
     "title": "Motorsport Engineering Internship - 2027",
@@ -14428,6 +14420,14 @@
     "url": "https://www.okta.com/company/careers/opportunity/8191506?gh_jid=8191506",
     "company": "Okta",
     "location": "Chicago, Illinois",
+    "status": "Closed",
+    "date_added": "2026-09-14"
+  },
+  {
+    "title": "Software Engineering Intern, Android (Summer 2027)",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
+    "company": "Robinhood",
+    "location": "Menlo Park, CA; New York, NY",
     "status": "Closed",
     "date_added": "2026-09-14"
   },
