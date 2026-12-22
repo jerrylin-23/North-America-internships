@@ -16,6 +16,22 @@
     "date_added": "2026-12-22"
   },
   {
+    "title": "Software Engineering Intern – Agentic AI Platform",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
+    "company": "Bosch",
+    "location": "Sunnyvale, CA, United States",
+    "status": "Active",
+    "date_added": "2026-12-22"
+  },
+  {
+    "title": "Computer Vision Software Engineering Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
+    "company": "Intuitive",
+    "location": "Sunnyvale, CA, United States",
+    "status": "Active",
+    "date_added": "2026-12-22"
+  },
+  {
     "title": "AME Intern - Logistics Engineering",
     "url": "https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007",
     "company": "Lucid Motors",
@@ -28,6 +44,14 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557141753",
     "company": "Microsoft",
     "location": "United States, California, Mountain View; United States, Washington, Redmond",
+    "status": "Active",
+    "date_added": "2026-12-22"
+  },
+  {
+    "title": "Summer 2027 Intern - Slack Research, Undergrad",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
+    "company": "Salesforce",
+    "location": "California - San Francisco",
     "status": "Active",
     "date_added": "2026-12-22"
   },
@@ -3376,26 +3400,10 @@
     "date_added": "2026-10-26"
   },
   {
-    "title": "Intern - Cryogenics Engineer - Spring 2027",
-    "url": "https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f",
-    "company": "Commonwealth Fusion Systems",
-    "location": "Devens, MA",
-    "status": "Active",
-    "date_added": "2026-10-26"
-  },
-  {
     "title": "Intern - EHS Engineer - Spring or Summer 2027",
     "url": "https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea",
     "company": "Commonwealth Fusion Systems",
     "location": "Devens, MA",
-    "status": "Active",
-    "date_added": "2026-10-26"
-  },
-  {
-    "title": "Battery Engineering Intern, Cell Engineering (PhD)",
-    "url": "https://www.metacareers.com/jobs/938682979075854/",
-    "company": "Meta",
-    "location": "Sunnyvale, CA",
     "status": "Active",
     "date_added": "2026-10-26"
   },
@@ -9448,10 +9456,26 @@
     "date_added": "2026-10-27"
   },
   {
+    "title": "Intern - Cryogenics Engineer - Spring 2027",
+    "url": "https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f",
+    "company": "Commonwealth Fusion Systems",
+    "location": "Devens, MA",
+    "status": "Closed",
+    "date_added": "2026-10-26"
+  },
+  {
     "title": "Software Engineer, Intern (Summer 2027)",
     "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4747670005",
     "company": "Glean",
     "location": "Mountain View, CA",
+    "status": "Closed",
+    "date_added": "2026-10-26"
+  },
+  {
+    "title": "Battery Engineering Intern, Cell Engineering (PhD)",
+    "url": "https://www.metacareers.com/jobs/938682979075854/",
+    "company": "Meta",
+    "location": "Sunnyvale, CA",
     "status": "Closed",
     "date_added": "2026-10-26"
   },
