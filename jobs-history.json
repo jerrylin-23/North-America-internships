@@ -1,5 +1,45 @@
 [
   {
+    "title": "Data Science Intern, Guest & Host (PhD)",
+    "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861",
+    "company": "Airbnb",
+    "location": "San Francisco, CA",
+    "status": "Active",
+    "date_added": "2026-12-22"
+  },
+  {
+    "title": "AI/ML: Foundation Models - Intern",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
+    "company": "Bosch",
+    "location": "Sunnyvale, CA, United States",
+    "status": "Active",
+    "date_added": "2026-12-22"
+  },
+  {
+    "title": "AME Intern - Logistics Engineering",
+    "url": "https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007",
+    "company": "Lucid Motors",
+    "location": "Phoenix, AZ",
+    "status": "Active",
+    "date_added": "2026-12-22"
+  },
+  {
+    "title": "Research Intern - MSR AI Interaction and Learning",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557141753",
+    "company": "Microsoft",
+    "location": "United States, California, Mountain View; United States, Washington, Redmond",
+    "status": "Active",
+    "date_added": "2026-12-22"
+  },
+  {
+    "title": "Hardware Engineer (Summer Co-Op 2027)",
+    "url": "https://job-boards.greenhouse.io/verkada/jobs/5331186007",
+    "company": "Verkada",
+    "location": "San Mateo, CA United States",
+    "status": "Active",
+    "date_added": "2026-12-22"
+  },
+  {
     "title": "Research Scientist Intern, Soft Materials",
     "url": "https://www.metacareers.com/jobs/1086502401129423/",
     "company": "Meta",
@@ -108,14 +148,6 @@
     "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
     "company": "Figure AI",
     "location": "San Jose, CA",
-    "status": "Active",
-    "date_added": "2026-12-17"
-  },
-  {
-    "title": "Software Engineering Intern",
-    "url": "https://jobs.smartrecruiters.com/Intuitive/744000167742699",
-    "company": "Intuitive",
-    "location": "Sunnyvale, CA, United States",
     "status": "Active",
     "date_added": "2026-12-17"
   },
@@ -656,7 +688,7 @@
     "date_added": "2026-12-08"
   },
   {
-    "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+    "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
     "company": "Waymo",
     "location": "Mountain View, California",
@@ -2072,14 +2104,6 @@
     "date_added": "2026-11-13"
   },
   {
-    "title": "Contract Student Worker - Software Engineer (20/hrs week)",
-    "url": "https://jobs.lever.co/zoox/116fa648-0397-47b5-a7ab-08d7f96594b3",
-    "company": "Zoox",
-    "location": "Foster City, CA",
-    "status": "Active",
-    "date_added": "2026-11-13"
-  },
-  {
     "title": "Data Scientist Intern [Summer 2027]",
     "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db",
     "company": "Zoox",
@@ -3283,7 +3307,7 @@
     "title": "Research Scientist Intern, AI Research - Speech & Audio (PhD)",
     "url": "https://www.metacareers.com/jobs/1567168005156007/",
     "company": "Meta",
-    "location": "Menlo Park, CA; New York, NY",
+    "location": "Menlo Park, CA; Seattle, WA; New York, NY",
     "status": "Active",
     "date_added": "2026-10-27"
   },
@@ -5328,14 +5352,6 @@
     "date_added": "2026-09-30"
   },
   {
-    "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198",
-    "company": "Waymo",
-    "location": "Mountain View, CA, USA",
-    "status": "Active",
-    "date_added": "2026-09-30"
-  },
-  {
     "title": "Chemical Engineer / Chemist Postdoctoral Intern",
     "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Electrical-Hardware-Engineering-Intern_UNI4765-1",
     "company": "HP",
@@ -5804,14 +5820,6 @@
     "url": "https://job-boards.greenhouse.io/drweng/jobs/7818540",
     "company": "DRW",
     "location": "Chicago, New York City",
-    "status": "Active",
-    "date_added": "2026-09-20"
-  },
-  {
-    "title": "Quantitative Trading Analyst Intern",
-    "url": "https://job-boards.greenhouse.io/drweng/jobs/7668776",
-    "company": "DRW",
-    "location": "Chicago, Illinois",
     "status": "Active",
     "date_added": "2026-09-20"
   },
@@ -6704,6 +6712,14 @@
     "date_added": "2026-09-20"
   },
   {
+    "title": "2027 Summer Intern, MS/PhD, Software Engineer",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8193731",
+    "company": "Waymo",
+    "location": "San Francisco, California",
+    "status": "Active",
+    "date_added": "2026-09-20"
+  },
+  {
     "title": "Controls Engineer Intern (Summer 2027)",
     "url": "https://www.zipline.com/open-roles/7903889003?gh_jid=7903889003",
     "company": "Zipline",
@@ -6998,14 +7014,6 @@
     "location": "US, Oregon, Hillsboro",
     "status": "Active",
     "date_added": "2026-09-10"
-  },
-  {
-    "title": "Analytics Engineer Intern",
-    "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
-    "company": "Coinbase",
-    "location": "Hybrid - New York, NY",
-    "status": "Active",
-    "date_added": "2026-09-09"
   },
   {
     "title": "Machine Learning Engineer Intern",
@@ -7856,6 +7864,14 @@
     "date_added": "2026-06-17"
   },
   {
+    "title": "Software Engineering Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000167742699",
+    "company": "Intuitive",
+    "location": "Sunnyvale, CA, United States",
+    "status": "Closed",
+    "date_added": "2026-12-17"
+  },
+  {
     "title": "Summer 2027 Intern - AI Builder",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1",
     "company": "Salesforce",
@@ -8492,6 +8508,14 @@
     "url": "https://jobs.lever.co/shieldai/c33ab680-2625-4da1-a96c-41bea441b98b",
     "company": "Shield AI",
     "location": "Washington, D.C.",
+    "status": "Closed",
+    "date_added": "2026-11-13"
+  },
+  {
+    "title": "Contract Student Worker - Software Engineer (20/hrs week)",
+    "url": "https://jobs.lever.co/zoox/116fa648-0397-47b5-a7ab-08d7f96594b3",
+    "company": "Zoox",
+    "location": "Foster City, CA",
     "status": "Closed",
     "date_added": "2026-11-13"
   },
@@ -11592,6 +11616,14 @@
     "date_added": "2026-09-30"
   },
   {
+    "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198",
+    "company": "Waymo",
+    "location": "Mountain View, CA, USA",
+    "status": "Closed",
+    "date_added": "2026-09-30"
+  },
+  {
     "title": "2027 Summer Intern, BS, Software Engineering, Labeling",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8238525",
     "company": "Waymo",
@@ -12824,6 +12856,14 @@
     "date_added": "2026-09-20"
   },
   {
+    "title": "Quantitative Trading Analyst Intern",
+    "url": "https://job-boards.greenhouse.io/drweng/jobs/7668776",
+    "company": "DRW",
+    "location": "Chicago, Illinois",
+    "status": "Closed",
+    "date_added": "2026-09-20"
+  },
+  {
     "title": "Software Developer Intern",
     "url": "https://job-boards.greenhouse.io/drweng/jobs/7991196",
     "company": "DRW",
@@ -13644,14 +13684,6 @@
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8177651",
     "company": "Waymo",
     "location": "San Francisco, California, USA ",
-    "status": "Closed",
-    "date_added": "2026-09-20"
-  },
-  {
-    "title": "2027 Summer Intern, BS/MS, Software Engineer",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8193731",
-    "company": "Waymo",
-    "location": "San Francisco, California",
     "status": "Closed",
     "date_added": "2026-09-20"
   },
@@ -14700,6 +14732,14 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Hardware-Asset-Management-Analyst--Winter-2027--Co-op-Internship----8-months_R260026279-2",
     "company": "BMO",
     "location": "Toronto, ON, CAN",
+    "status": "Closed",
+    "date_added": "2026-09-09"
+  },
+  {
+    "title": "Analytics Engineer Intern",
+    "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
+    "company": "Coinbase",
+    "location": "Hybrid - New York, NY",
     "status": "Closed",
     "date_added": "2026-09-09"
   },
