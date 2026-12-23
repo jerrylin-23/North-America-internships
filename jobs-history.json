@@ -1,5 +1,21 @@
 [
   {
+    "title": "Research Intern, Machine Perception for Input and Interaction (PhD)",
+    "url": "https://www.metacareers.com/jobs/954075164459022/",
+    "company": "Meta",
+    "location": "Sunnyvale, CA",
+    "status": "Active",
+    "date_added": "2026-12-23"
+  },
+  {
+    "title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+    "company": "Waymo",
+    "location": "Mountain View, California",
+    "status": "Active",
+    "date_added": "2026-12-23"
+  },
+  {
     "title": "Data Science Intern, Guest & Host (PhD)",
     "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861",
     "company": "Airbnb",
@@ -264,14 +280,6 @@
     "date_added": "2026-12-16"
   },
   {
-    "title": "Research Intern, Machine Perception for Input and Interaction (PhD)",
-    "url": "https://www.metacareers.com/jobs/2621256928341063/",
-    "company": "Meta",
-    "location": "Sunnyvale, CA",
-    "status": "Active",
-    "date_added": "2026-12-16"
-  },
-  {
     "title": "Research Scientist Intern, Flexible and Stretchable Electronics (PhD)",
     "url": "https://www.metacareers.com/jobs/1455976896722903/",
     "company": "Meta",
@@ -356,14 +364,6 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
     "company": "Microsoft",
     "location": "United States, Oregon, Hillsboro; United States, California, Mountain View",
-    "status": "Active",
-    "date_added": "2026-12-16"
-  },
-  {
-    "title": "Security Research: Internship Opportunities, SPEAR Team",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
     "status": "Active",
     "date_added": "2026-12-16"
   },
@@ -740,14 +740,6 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165785707",
     "company": "Bosch",
     "location": "Pineville, NC, United States",
-    "status": "Active",
-    "date_added": "2026-12-07"
-  },
-  {
-    "title": "Computer Vision Engineering Intern",
-    "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
-    "company": "Intuitive",
-    "location": "Sunnyvale, CA, United States, Remote",
     "status": "Active",
     "date_added": "2026-12-07"
   },
@@ -1898,14 +1890,6 @@
   {
     "title": "Contract Student Worker - Software Engineer (40hrs/wk)",
     "url": "https://jobs.lever.co/zoox/839d987e-2236-4efe-8753-ee208b8d4e29",
-    "company": "Zoox",
-    "location": "Foster City, CA",
-    "status": "Active",
-    "date_added": "2026-11-19"
-  },
-  {
-    "title": "Contract Student Worker- Software Engineer Mobile Developer Experience",
-    "url": "https://jobs.lever.co/zoox/895ed1fe-9547-40d1-aec5-ffed2a2f82e3",
     "company": "Zoox",
     "location": "Foster City, CA",
     "status": "Active",
@@ -6416,6 +6400,14 @@
     "date_added": "2026-09-20"
   },
   {
+    "title": "Security Risk Management Intern (Summer 2027)",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
+    "company": "Robinhood",
+    "location": "Menlo Park, CA",
+    "status": "Active",
+    "date_added": "2026-09-20"
+  },
+  {
     "title": "(New Grad) Account Development Representative II - Atlanta",
     "url": "https://www.samsara.com/company/careers/roles/8094373?gh_jid=8094373",
     "company": "Samsara",
@@ -7880,6 +7872,22 @@
     "date_added": "2026-12-17"
   },
   {
+    "title": "Research Intern, Machine Perception for Input and Interaction (PhD)",
+    "url": "https://www.metacareers.com/jobs/2621256928341063/",
+    "company": "Meta",
+    "location": "Sunnyvale, CA",
+    "status": "Closed",
+    "date_added": "2026-12-16"
+  },
+  {
+    "title": "Security Research: Internship Opportunities, SPEAR Team",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
+    "status": "Closed",
+    "date_added": "2026-12-16"
+  },
+  {
     "title": "Summer 2027 Intern - AI Builder",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1",
     "company": "Salesforce",
@@ -7934,6 +7942,14 @@
     "location": "United States, Washington, Redmond",
     "status": "Closed",
     "date_added": "2026-12-08"
+  },
+  {
+    "title": "Computer Vision Engineering Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
+    "company": "Intuitive",
+    "location": "Sunnyvale, CA, United States, Remote",
+    "status": "Closed",
+    "date_added": "2026-12-07"
   },
   {
     "title": "Embodied AI Intern, Advanced Manufacturing (Reality Labs)",
@@ -8276,6 +8292,14 @@
     "url": "https://www.mongodb.com/careers/job/?gh_jid=8346138",
     "company": "MongoDB",
     "location": "New York City",
+    "status": "Closed",
+    "date_added": "2026-11-19"
+  },
+  {
+    "title": "Contract Student Worker- Software Engineer Mobile Developer Experience",
+    "url": "https://jobs.lever.co/zoox/895ed1fe-9547-40d1-aec5-ffed2a2f82e3",
+    "company": "Zoox",
+    "location": "Foster City, CA",
     "status": "Closed",
     "date_added": "2026-11-19"
   },
@@ -13386,14 +13410,6 @@
   {
     "title": "PeopleX Insights & Analytics Intern (Summer 2027)",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8198255?t=gh_src=&gh_jid=8198255",
-    "company": "Robinhood",
-    "location": "Menlo Park, CA",
-    "status": "Closed",
-    "date_added": "2026-09-20"
-  },
-  {
-    "title": "Security Risk Management Intern (Summer 2027)",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
     "company": "Robinhood",
     "location": "Menlo Park, CA",
     "status": "Closed",
