@@ -1,5 +1,13 @@
 [
   {
+    "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+    "company": "Databricks",
+    "location": "New York City, New York; San Francisco, California",
+    "status": "Active",
+    "date_added": "2026-12-23"
+  },
+  {
     "title": "Research Intern, Machine Perception for Input and Interaction (PhD)",
     "url": "https://www.metacareers.com/jobs/954075164459022/",
     "company": "Meta",
@@ -768,14 +776,6 @@
     "date_added": "2026-12-07"
   },
   {
-    "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
-    "company": "Waymo",
-    "location": "Mountain View, California",
-    "status": "Active",
-    "date_added": "2026-12-07"
-  },
-  {
     "title": "Research Intern - AI System Architecture Modeling and Performance",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
     "company": "Microsoft",
@@ -1056,7 +1056,7 @@
     "date_added": "2026-12-01"
   },
   {
-    "title": "Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD)",
+    "title": "Research Scientist Intern - Multimodal Agentic Post-Training (PhD)",
     "url": "https://www.metacareers.com/jobs/4748097332169551/",
     "company": "Meta",
     "location": "Menlo Park, CA; New York, NY",
@@ -2856,14 +2856,6 @@
     "date_added": "2026-11-04"
   },
   {
-    "title": "Research Scientist Intern, Generative AI & Computational Photography (PhD)",
-    "url": "https://www.metacareers.com/jobs/2572072169967580/",
-    "company": "Meta",
-    "location": "Sunnyvale, CA; Redmond, WA; Cambridge, MA; Burlingame, CA",
-    "status": "Active",
-    "date_added": "2026-11-04"
-  },
-  {
     "title": "Research Scientist Intern, AI Maps (PhD)",
     "url": "https://www.metacareers.com/jobs/2439439363131036/",
     "company": "Meta",
@@ -3052,14 +3044,6 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158774229",
     "company": "Bosch",
     "location": "Grand Rapids, MI, United States",
-    "status": "Active",
-    "date_added": "2026-10-30"
-  },
-  {
-    "title": "Intern - R&D Test Engineer - Spring or Summer 2027",
-    "url": "https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05",
-    "company": "Commonwealth Fusion Systems",
-    "location": "Devens, MA & Somerville, MA",
     "status": "Active",
     "date_added": "2026-10-30"
   },
@@ -3260,14 +3244,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10590368/network-development-engineer-intern-2027-summer",
     "company": "Amazon",
     "location": "Seattle, Washington, USA",
-    "status": "Active",
-    "date_added": "2026-10-27"
-  },
-  {
-    "title": "Intern - Systems Engineer - Summer 2027",
-    "url": "https://jobs.lever.co/cfsenergy/32e62a79-eff5-4a58-83fd-51a60eb57707",
-    "company": "Commonwealth Fusion Systems",
-    "location": "Devens, MA",
     "status": "Active",
     "date_added": "2026-10-27"
   },
@@ -3592,7 +3568,7 @@
     "date_added": "2026-10-22"
   },
   {
-    "title": "Research Scientist Intern, MSL Agents (PhD)",
+    "title": "Research Scientist Intern, Agents (PhD)",
     "url": "https://www.metacareers.com/jobs/1136354555738164/",
     "company": "Meta",
     "location": "Menlo Park, CA",
@@ -7960,6 +7936,14 @@
     "date_added": "2026-12-07"
   },
   {
+    "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
+    "company": "Waymo",
+    "location": "Mountain View, California",
+    "status": "Closed",
+    "date_added": "2026-12-07"
+  },
+  {
     "title": "Research Scientist Intern, Agentic Robot Policy (PhD)",
     "url": "https://www.metacareers.com/jobs/2145755106044175/",
     "company": "Meta",
@@ -8889,6 +8873,14 @@
   },
   {
     "title": "Research Scientist Intern, Generative AI & Computational Photography (PhD)",
+    "url": "https://www.metacareers.com/jobs/2572072169967580/",
+    "company": "Meta",
+    "location": "Sunnyvale, CA; Redmond, WA; Cambridge, MA; Burlingame, CA",
+    "status": "Closed",
+    "date_added": "2026-11-04"
+  },
+  {
+    "title": "Research Scientist Intern, Generative AI & Computational Photography (PhD)",
     "url": "https://www.metacareers.com/jobs/2862704290847533/",
     "company": "Meta",
     "location": "Redmond, WA",
@@ -9092,6 +9084,14 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158818709",
     "company": "Bosch",
     "location": "Florence, KY, United States",
+    "status": "Closed",
+    "date_added": "2026-10-30"
+  },
+  {
+    "title": "Intern - R&D Test Engineer - Spring or Summer 2027",
+    "url": "https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05",
+    "company": "Commonwealth Fusion Systems",
+    "location": "Devens, MA & Somerville, MA",
     "status": "Closed",
     "date_added": "2026-10-30"
   },
@@ -9356,6 +9356,14 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158110593",
     "company": "Bosch",
     "location": "Farmington Hills, MI, United States",
+    "status": "Closed",
+    "date_added": "2026-10-27"
+  },
+  {
+    "title": "Intern - Systems Engineer - Summer 2027",
+    "url": "https://jobs.lever.co/cfsenergy/32e62a79-eff5-4a58-83fd-51a60eb57707",
+    "company": "Commonwealth Fusion Systems",
+    "location": "Devens, MA",
     "status": "Closed",
     "date_added": "2026-10-27"
   },
