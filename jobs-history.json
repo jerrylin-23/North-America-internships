@@ -1,5 +1,13 @@
 [
   {
+    "title": "AI Research Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000168821019",
+    "company": "Intuitive",
+    "location": "Sunnyvale, CA, United States",
+    "status": "Active",
+    "date_added": "2026-12-24"
+  },
+  {
     "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
     "company": "Databricks",
@@ -2332,14 +2340,6 @@
     "url": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a",
     "company": "Palantir",
     "location": "New York, NY",
-    "status": "Active",
-    "date_added": "2026-11-10"
-  },
-  {
-    "title": "Electrical Engineering Co-Op",
-    "url": "https://www.samsara.com/company/careers/roles/8226608?gh_jid=8226608",
-    "company": "Samsara",
-    "location": "San Francisco - SF9",
     "status": "Active",
     "date_added": "2026-11-10"
   },
@@ -8660,6 +8660,14 @@
     "url": "https://www.rubrik.com/company/careers/departments/job.8350601?gh_jid=8350601",
     "company": "Rubrik",
     "location": "Palo Alto, CA",
+    "status": "Closed",
+    "date_added": "2026-11-10"
+  },
+  {
+    "title": "Electrical Engineering Co-Op",
+    "url": "https://www.samsara.com/company/careers/roles/8226608?gh_jid=8226608",
+    "company": "Samsara",
+    "location": "San Francisco - SF9",
     "status": "Closed",
     "date_added": "2026-11-10"
   },
