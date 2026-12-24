@@ -2832,14 +2832,6 @@
     "date_added": "2026-11-04"
   },
   {
-    "title": "Research Scientist Intern, GenAI Safety (PhD)",
-    "url": "https://www.metacareers.com/jobs/993713283787464/",
-    "company": "Meta",
-    "location": "Menlo Park, CA; San Francisco, CA",
-    "status": "Active",
-    "date_added": "2026-11-04"
-  },
-  {
     "title": "Hardware Systems Architecture Intern, Performance & Workload Analysis",
     "url": "https://www.metacareers.com/jobs/1296272445973940/",
     "company": "Meta",
@@ -3252,14 +3244,6 @@
     "url": "https://www.metacareers.com/jobs/2171476533578976/",
     "company": "Meta",
     "location": "Menlo Park, CA",
-    "status": "Active",
-    "date_added": "2026-10-27"
-  },
-  {
-    "title": "Research Scientist Intern, Audio AI (PhD)",
-    "url": "https://www.metacareers.com/jobs/1160814043168431/",
-    "company": "Meta",
-    "location": "Bellevue, WA; Menlo Park, CA",
     "status": "Active",
     "date_added": "2026-10-27"
   },
@@ -4624,14 +4608,6 @@
     "date_added": "2026-10-10"
   },
   {
-    "title": "2027 Summer Intern, PhD, Research, Post Training",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8257006",
-    "company": "Waymo",
-    "location": "Mountain View, CA, USA; San Francisco, CA, USA",
-    "status": "Active",
-    "date_added": "2026-10-10"
-  },
-  {
     "title": "Firmware Engineer Intern (Summer 2027) ",
     "url": "https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003",
     "company": "Zipline",
@@ -5156,14 +5132,6 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152918940",
     "company": "Bosch",
     "location": "Burlington, ON, Canada",
-    "status": "Active",
-    "date_added": "2026-10-01"
-  },
-  {
-    "title": "Computational Plasma Research Summer 2027 Intern",
-    "url": "https://jobs.ashbyhq.com/helion/d2a1f8af-a310-44af-a5bc-c68816ebb7f6",
-    "company": "Helion",
-    "location": "Everett, WA",
     "status": "Active",
     "date_added": "2026-10-01"
   },
@@ -5764,14 +5732,6 @@
     "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/USA-RESEARCH-TRIANGLE-PARK/Software-Consulting-Engineer-I--Intern--United-States_2025180",
     "company": "Cisco",
     "location": "USA-RESEARCH TRIANGLE PARK",
-    "status": "Active",
-    "date_added": "2026-09-20"
-  },
-  {
-    "title": "Associate Product Manager Intern",
-    "url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322",
-    "company": "Coinbase",
-    "location": "Hybrid - San Francisco, CA",
     "status": "Active",
     "date_added": "2026-09-20"
   },
@@ -6996,14 +6956,6 @@
     "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441",
     "company": "Coinbase",
     "location": "Hybrid - San Francisco, CA",
-    "status": "Active",
-    "date_added": "2026-09-09"
-  },
-  {
-    "title": "People Analytics Intern",
-    "url": "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517",
-    "company": "Coinbase",
-    "location": "Hybrid - New York, NY",
     "status": "Active",
     "date_added": "2026-09-09"
   },
@@ -8872,6 +8824,14 @@
     "date_added": "2026-11-04"
   },
   {
+    "title": "Research Scientist Intern, GenAI Safety (PhD)",
+    "url": "https://www.metacareers.com/jobs/993713283787464/",
+    "company": "Meta",
+    "location": "Menlo Park, CA; San Francisco, CA",
+    "status": "Closed",
+    "date_added": "2026-11-04"
+  },
+  {
     "title": "Research Scientist Intern, Generative AI & Computational Photography (PhD)",
     "url": "https://www.metacareers.com/jobs/2572072169967580/",
     "company": "Meta",
@@ -9420,6 +9380,14 @@
     "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Project-Management-Intern--MBA---Summer-2027_2604440",
     "company": "Marvell",
     "location": "Santa Clara, CA",
+    "status": "Closed",
+    "date_added": "2026-10-27"
+  },
+  {
+    "title": "Research Scientist Intern, Audio AI (PhD)",
+    "url": "https://www.metacareers.com/jobs/1160814043168431/",
+    "company": "Meta",
+    "location": "Bellevue, WA; Menlo Park, CA",
     "status": "Closed",
     "date_added": "2026-10-27"
   },
@@ -10656,6 +10624,14 @@
     "date_added": "2026-10-10"
   },
   {
+    "title": "2027 Summer Intern, PhD, Research, Post Training",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8257006",
+    "company": "Waymo",
+    "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+    "status": "Closed",
+    "date_added": "2026-10-10"
+  },
+  {
     "title": "2027 Summer Intern, PhD, Research, AV Planning",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8258070",
     "company": "Waymo",
@@ -11380,6 +11356,14 @@
     "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4595665005",
     "company": "Glean",
     "location": "Mountain View, CA",
+    "status": "Closed",
+    "date_added": "2026-10-01"
+  },
+  {
+    "title": "Computational Plasma Research Summer 2027 Intern",
+    "url": "https://jobs.ashbyhq.com/helion/d2a1f8af-a310-44af-a5bc-c68816ebb7f6",
+    "company": "Helion",
+    "location": "Everett, WA",
     "status": "Closed",
     "date_added": "2026-10-01"
   },
@@ -12852,6 +12836,14 @@
     "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Software-Engineer-I--Intern----United-States_2025890",
     "company": "Cisco",
     "location": "RTP, North Carolina, US",
+    "status": "Closed",
+    "date_added": "2026-09-20"
+  },
+  {
+    "title": "Associate Product Manager Intern",
+    "url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322",
+    "company": "Coinbase",
+    "location": "Hybrid - San Francisco, CA",
     "status": "Closed",
     "date_added": "2026-09-20"
   },
@@ -14780,6 +14772,14 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Hardware-Asset-Management-Analyst--Winter-2027--Co-op-Internship----8-months_R260026279-2",
     "company": "BMO",
     "location": "Toronto, ON, CAN",
+    "status": "Closed",
+    "date_added": "2026-09-09"
+  },
+  {
+    "title": "People Analytics Intern",
+    "url": "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517",
+    "company": "Coinbase",
+    "location": "Hybrid - New York, NY",
     "status": "Closed",
     "date_added": "2026-09-09"
   },
