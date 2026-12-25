@@ -1,18 +1,9 @@
 // @ts-check
 /** @typedef {import('./_types.js').Provider} Provider */
 
-// Workday provider — hits the public CXS jobs endpoint (POST, paginated).
-// Auto-detects from careers_url pattern
-// `https://<tenant>.<instance>.myworkdayjobs.com[/<locale>]/<site>`,
-// e.g. https://23andme.wd5.myworkdayjobs.com/23 →
-//      POST https://23andme.wd5.myworkdayjobs.com/wday/cxs/23andme/23/jobs
-//
-// Workday only exposes a relative "postedOn" label ("Posted Today",
-// "Posted 5 Days Ago", "Posted 30+ Days Ago"); postedAt is derived from it
-// and omitted for the unbounded "30+ Days Ago" form.
+import { offsetPages, requireArray } from './_jobs.mjs';
 
 const PAGE_SIZE = 20;
-const MAX_PAGES = 50; // safety cap — at most 1000 postings per site
 
 function resolveEndpoint(entry) {
   const url = entry.careers_url || '';
@@ -50,28 +41,17 @@ export default {
     const ep = resolveEndpoint(entry);
     if (!ep) throw new Error(`workday: cannot derive CXS endpoint for ${entry.name}`);
 
-    // Large Workday tenants (thousands of postings) overflow the MAX_PAGES cap,
-    // so their internships can fall outside the fetched window. Such entries can
-    // set `query` to narrow server-side (e.g. "intern"). Defaults to '' (all).
-    const searchText = entry.query || '';
+    const pages = offsetPages('workday', PAGE_SIZE, async offset => {
+      const json = /** @type {{jobPostings?: unknown[], total?: number}} */ (await ctx.fetchJson(ep.api, {
+        method: 'POST',
+        body: JSON.stringify({ limit: PAGE_SIZE, offset, searchText: entry.query || '', appliedFacets: {} }),
+        headers: { 'content-type': 'application/json', accept: 'application/json' },
+      }));
+      return { items: requireArray(json?.jobPostings, 'workday'), total: json?.total };
+    });
 
     const jobs = [];
-    let total;
-    for (let page = 0; page < MAX_PAGES; page++) {
-      const body = JSON.stringify({
-        limit: PAGE_SIZE,
-        offset: page * PAGE_SIZE,
-        searchText,
-        appliedFacets: {},
-      });
-      const json = await ctx.fetchJson(ep.api, {
-        method: 'POST',
-        body,
-        headers: { 'content-type': 'application/json', accept: 'application/json' },
-      });
-      if (!Array.isArray(json?.jobPostings)) throw new Error('workday: invalid response');
-      const postings = json.jobPostings;
-      if (page === 0 && Number.isFinite(json.total)) total = json.total;
+    for await (const postings of pages) {
       for (const j of postings) {
         if (!j.externalPath) continue;
         jobs.push({
@@ -82,8 +62,6 @@ export default {
           postedAt: parsePostedOn(j.postedOn),
         });
       }
-      if (postings.length < PAGE_SIZE || (page + 1) * PAGE_SIZE >= total) break;
-      if (page === MAX_PAGES - 1) throw new Error('workday: incomplete scan, page limit reached');
     }
     return jobs;
   },

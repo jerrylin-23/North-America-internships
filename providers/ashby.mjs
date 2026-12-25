@@ -1,20 +1,12 @@
 // @ts-check
 /** @typedef {import('./_types.js').Provider} Provider */
+import { setTimeout as sleep } from 'node:timers/promises';
+import { requireArray, toEpochMs } from './_jobs.mjs';
 
-// Ashby provider — hits the public posting-api endpoint.
-// Auto-detects from careers_url pattern `https://jobs.ashbyhq.com/<slug>`.
-//
-// Ashby's public posting-api carries a ~10s+ server-side latency floor
-// (response time is independent of board size) and rate-limits repeated
-// unauthenticated hits. The global default timeout (10s, providers/_http.mjs)
-// sits right on that floor, so requests race the timeout and abort. We give
-// Ashby a longer timeout plus a backoff+jitter retry (the backoff spaces
-// requests out to dodge rate-limiting).
-// See .planning/codebase/ashby-scan-abort-diagnosis.md.
+// Ashby boards can exceed the default 10 second timeout.
 const ASHBY_TIMEOUT_MS = 30_000;
 const ASHBY_RETRIES = 2;
 
-// Annualization multipliers for different compensation intervals
 const INTERVAL_MULTIPLIERS = {
   '1 HOUR': 2080,
   '1 DAY': 260,
@@ -28,50 +20,27 @@ const INTERVAL_MULTIPLIERS = {
   '1 YEAR': 1,
 };
 
-/**
- * Parse compensation data from Ashby job object.
- * Returns structured salary object with min, max, and currency,
- * or null if no valid compensation data exists.
- * @param {any} job - Ashby job object
- * @returns {{min: number, max: number, currency: string}|null}
- */
+function amount(value) {
+  if (value == null || (typeof value === 'string' && !value.trim())) return null;
+  const number = Number(value);
+  return Number.isFinite(number) && number >= 0 ? number : null;
+}
+
 export function parseCompensation(job) {
   const comp = job?.compensation;
   if (!comp) return null;
+  const multiplier = INTERVAL_MULTIPLIERS[comp.interval || '1 YEAR'];
+  if (typeof multiplier !== 'number') return null;
 
-  const interval = /** @type {keyof typeof INTERVAL_MULTIPLIERS} */ (comp.interval || '1 YEAR');
-  const multiplier = INTERVAL_MULTIPLIERS[interval];
-  if (!multiplier) return null;
-
-  // Coerce and validate numeric fields — malformed API payloads must not propagate
-  /** @param {any} v */
-  const normalizeNum = (v) => {
-    if (v == null) return null;
-    if (typeof v === 'string' && v.trim() === '') return null;
-    const n = Number(v);
-    return Number.isFinite(n) && n >= 0 ? n : null;
-  };
-  const minValue = normalizeNum(comp.minValue);
-  const maxValue = normalizeNum(comp.maxValue);
-  const currency = typeof comp.currency === 'string' ? comp.currency.trim() : '';
-
-  // If neither min nor max is provided, no valid compensation
-  if (minValue == null && maxValue == null) return null;
-
-  // Annualize the values
-  const min = minValue != null ? minValue * multiplier : null;
-  const max = maxValue != null ? maxValue * multiplier : null;
-
-  // Must have at least one valid annual value
+  const min = amount(comp.minValue);
+  const max = amount(comp.maxValue);
   if (min == null && max == null) return null;
-
-  // Ensure correct ordering (min <= max)
-  const resolvedMin = /** @type {number} */ (min ?? max);
-  const resolvedMax = /** @type {number} */ (max ?? min);
+  const low = min ?? max;
+  const high = max ?? min;
   return {
-    min: Math.min(resolvedMin, resolvedMax),
-    max: Math.max(resolvedMin, resolvedMax),
-    currency: currency.toUpperCase(),
+    min: Math.min(low, high) * multiplier,
+    max: Math.max(low, high) * multiplier,
+    currency: typeof comp.currency === 'string' ? comp.currency.trim().toUpperCase() : '',
   };
 }
 
@@ -89,15 +58,6 @@ function resolveApiUrl(entry) {
   return null;
 }
 
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-
-// NaN-safe Date.parse — `|| undefined` would also coerce a valid epoch 0.
-function toEpochMs(value) {
-  if (!value) return undefined;
-  const parsed = Date.parse(value);
-  return Number.isNaN(parsed) ? undefined : parsed;
-}
-
 /** @type {Provider} */
 export default {
   id: 'ashby',
@@ -110,17 +70,10 @@ export default {
   async fetch(entry, ctx) {
     const apiUrl = resolveApiUrl(entry);
     if (!apiUrl) throw new Error(`ashby: cannot derive API URL for ${entry.name}`);
-    let lastErr;
-    for (let attempt = 0; attempt <= ASHBY_RETRIES; attempt++) {
-      if (attempt > 0) {
-        // exponential backoff + jitter — spaces out retries to dodge Ashby rate-limiting
-        const backoff = 1000 * 2 ** (attempt - 1) + Math.floor(Math.random() * 500);
-        await sleep(backoff);
-      }
+    for (let attempt = 0; ; attempt++) {
       try {
         const json = /** @type {any} */ (await ctx.fetchJson(apiUrl, { timeoutMs: ASHBY_TIMEOUT_MS }));
-        if (!Array.isArray(json?.jobs)) throw new Error('ashby: invalid response');
-        const jobs = json.jobs;
+        const jobs = requireArray(json?.jobs, 'ashby');
         return jobs.map(/** @param {any} j */ (j) => ({
           title: j.title || '',
           url: j.jobUrl || '',
@@ -130,9 +83,9 @@ export default {
           postedAt: toEpochMs(j.publishedAt),
         }));
       } catch (e) {
-        lastErr = e;
+        if (attempt === ASHBY_RETRIES) throw e;
+        await sleep(1000 * 2 ** attempt + Math.floor(Math.random() * 500));
       }
     }
-    throw lastErr;
   },
 };

@@ -1,8 +1,6 @@
 // @ts-check
 /** @typedef {import('./_types.js').Provider} Provider */
-
-// Lever provider — hits the public postings endpoint.
-// Auto-detects from careers_url pattern `https://jobs.lever.co/<slug>`.
+import { requireArray } from './_jobs.mjs';
 
 function resolveApiUrl(entry) {
   const url = entry.careers_url || '';
@@ -24,8 +22,7 @@ export default {
     const apiUrl = resolveApiUrl(entry);
     if (!apiUrl) throw new Error(`lever: cannot derive API URL for ${entry.name}`);
     const json = await ctx.fetchJson(apiUrl);
-    if (!Array.isArray(json)) throw new Error('lever: invalid response');
-    return json.map(j => ({
+    return requireArray(json, 'lever').map(j => ({
       title: j.text || '',
       url: j.hostedUrl || '',
       company: entry.name,
