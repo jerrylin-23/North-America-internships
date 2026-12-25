@@ -1,17 +1,6 @@
 // @ts-check
 /** @typedef {import('./_types.js').Provider} Provider */
-
-// Microsoft provider — Microsoft migrated its careers site to Eightfold's
-// "PCSX" platform (apply.careers.microsoft.com). That is the same vendor as
-// eightfold.mjs, but a different API surface: `/api/pcsx/search` returns the
-// positions under `data.positions` rather than at the top level, so it needs
-// its own reader.
-//
-//   https://apply.careers.microsoft.com → GET
-//   https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=intern
-//
-// The endpoint caps `num` at 10 regardless of what is requested, so paging
-// walks `start` in steps of 10.
+import { requireArray } from './_jobs.mjs';
 
 const PAGE_SIZE = 10; // server-enforced cap
 const MAX_PAGES = 40; // safety cap — at most 400 postings per query
@@ -53,19 +42,20 @@ export default {
     const seen = new Set();
 
     for (const query of QUERIES) {
+      const params = new URLSearchParams({
+        domain: ep.domain,
+        query,
+        location: '',
+        start: '0',
+        num: String(PAGE_SIZE),
+      });
       for (let page = 0; page < MAX_PAGES; page++) {
-        const params = new URLSearchParams({
-          domain: ep.domain,
-          query,
-          location: '',
-          start: String(page * PAGE_SIZE),
-          num: String(PAGE_SIZE),
-        });
+        params.set('start', String(page * PAGE_SIZE));
         const json = /** @type {any} */ (await ctx.fetchJson(`${ep.api}?${params}`, {
           headers: { accept: 'application/json' },
         }));
 
-        const positions = Array.isArray(json?.data?.positions) ? json.data.positions : [];
+        const positions = requireArray(json?.data?.positions, 'microsoft');
         for (const p of positions) {
           if (!p.positionUrl) continue;
           const url = new URL(p.positionUrl, ep.origin).href;

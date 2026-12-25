@@ -1,6 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { isTechEarlyCareerNA, mergeHistory, uniqueBoards, detectProvider, runConcurrent } from '../crawl.js';
 import greenhouse from '../providers/greenhouse.mjs';
 import lever from '../providers/lever.mjs';
@@ -74,4 +78,93 @@ test('SmartRecruiters links use the public posting path', () => {
     location: { city: 'Toronto', country: 'Canada' },
   }] }, 'ServiceNow');
   assert.equal(job.url, 'https://jobs.smartrecruiters.com/ServiceNow/123');
+});
+
+test('board aliases keep the first entry and distinct tenant domains and searches', () => {
+  const board = { name: 'A', careers_url: 'https://explore.jobs.example.com/careers', domain: 'a.com' };
+  const alias = { ...board, careers_url: 'https://explore.jobs.example.com/?ref=alias' };
+  const other = { ...board, domain: 'b.com' };
+  const query = { ...board, query: 'graduate' };
+  assert.deepEqual(uniqueBoards([board, alias, other, query]), [board, other, query]);
+});
+
+test('concurrency preserves input order, accepts empty input and propagates failures', async () => {
+  let release;
+  const first = new Promise(resolve => { release = resolve; });
+  assert.deepEqual(await runConcurrent([() => first, () => { release(1); return 2; }], 2), [1, 2]);
+  assert.deepEqual(await runConcurrent([], 3), []);
+  await assert.rejects(runConcurrent([() => { throw new Error('failed'); }], 1), /failed/);
+});
+
+test('history keeps the last update per company URL and ignores missing URLs', () => {
+  const shared = { company: 'A', url: 'https://job/1', title: 'Old' };
+  const jobs = [shared, { ...shared, title: 'New' }, { ...shared, company: 'B' }, { company: 'A' }];
+  const merged = mergeHistory([], jobs, new Set(['A', 'B']), '2026-12-25');
+  assert.deepEqual(merged.map(job => [job.company, job.title]), [['A', 'New'], ['B', 'Old']]);
+});
+
+function fixtureCrawl(t, boards) {
+  const cwd = fs.mkdtempSync(join(tmpdir(), 'internship-crawl-'));
+  t.after(() => fs.rmSync(cwd, { recursive: true, force: true }));
+  const crawler = fileURLToPath(new URL('../crawl.js', import.meta.url));
+  fs.writeFileSync(join(cwd, 'companies.json'), JSON.stringify(boards));
+  return {
+    write: (name, text) => fs.writeFileSync(join(cwd, name), text),
+    read: name => fs.readFileSync(join(cwd, name), 'utf8'),
+    run: (...args) => execFileSync(process.execPath, [crawler, ...args], { cwd, stdio: 'pipe' }),
+  };
+}
+
+test('local parser runs preserve report, history and README formats, including dry runs', t => {
+  const board = {
+    name: 'Demo', enabled: true, careers_url: 'https://example.org/jobs',
+    parser: { command: process.execPath, args: ['fixture.mjs', '{company}'] },
+  };
+  const { write, read, run } = fixtureCrawl(t, [board, board]);
+  write('fixture.mjs', `
+    if (process.argv[2] !== 'Demo') throw Error('missing company argument');
+    console.log(JSON.stringify({ results: [
+      { name: 'Software Intern', applyUrl: '/1', locations: [{ name: 'Toronto' }, 'ON'] },
+      { title: 'Sales Intern', url: '/2', location: 'Toronto' },
+    ] }));
+  `);
+  run();
+  const report = JSON.parse(read('scan-report.json'));
+  assert.deepEqual(report.companies, [
+    { company: 'Demo', provider: 'local-parser', status: 'success', total: 2, matched: 1 },
+  ]);
+  const history = read('jobs-history.json');
+  const readme = read('README.md');
+  assert.deepEqual(JSON.parse(history), [{
+    title: 'Software Intern', url: 'https://example.org/1', company: 'Demo',
+    location: 'Toronto, ON', status: 'Active', date_added: report.date,
+  }]);
+  assert.ok(readme.includes(`| **Demo** | Software Intern | \`Toronto, ON\` | 🟢 Active | [Apply ↗](https://example.org/1) | ${report.date} |`));
+  write('fixture.mjs', "console.log('[]');");
+  run('--dry-run');
+  assert.equal(JSON.parse(read('scan-report.json')).companies[0].matched, 0);
+  assert.equal(read('jobs-history.json'), history);
+  assert.equal(read('README.md'), readme);
+});
+
+test('Greenhouse rejects an untrusted API host before fetching', async () => {
+  const entry = { api: 'https://boards-api.greenhouse.io.invalid/v1/boards/test/jobs' };
+  await assert.rejects(greenhouse.fetch(entry, { fetchJson: assert.fail }), /untrusted hostname/);
+});
+
+test('one successful board cannot close jobs from a failed board with the same company name', t => {
+  const board = (name, host, output) => ({
+    name, enabled: true, careers_url: `https://${host}.example.org/jobs`,
+    parser: { command: process.execPath, args: ['-e', `console.log('${output}')`] },
+  });
+  const boards = [board('Demo', 'a', '[]'), board('Demo', 'b', 'null'), board('Other', 'c', '[]')];
+  const jobs = boards.slice(1).map(({ name, careers_url }) => ({
+    company: name, url: careers_url + '/1', title: 'Software Intern',
+    location: 'Toronto', status: 'Active', date_added: '2026-01-01',
+  }));
+  const { write, read, run } = fixtureCrawl(t, boards);
+  write('jobs-history.json', JSON.stringify(jobs));
+  run();
+  const history = JSON.parse(read('jobs-history.json'));
+  assert.deepEqual(history.map(job => [job.company, job.status]), [['Demo', 'Active'], ['Other', 'Closed']]);
 });

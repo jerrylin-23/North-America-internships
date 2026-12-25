@@ -1,6 +1,3 @@
-// HTTP transport helpers shared across providers.
-// Files prefixed with _ are never loaded as providers by scan.mjs.
-
 const DEFAULT_TIMEOUT_MS = 10_000;
 const DEFAULT_USER_AGENT = 'Mozilla/5.0 (compatible; career-ops/1.3)';
 
@@ -29,18 +26,32 @@ async function fetchWithTimeout(url, { timeoutMs = DEFAULT_TIMEOUT_MS, headers =
   }
 }
 
-export async function fetchJson(url, opts = {}) {
+export function fetchJson(url, opts) {
   return fetchWithTimeout(url, opts, 'json');
 }
 
-export async function fetchText(url, opts = {}) {
+export function fetchText(url, opts) {
   return fetchWithTimeout(url, opts, 'text');
+}
+
+function sharePendingGets(request) {
+  const pending = new Map();
+  return (url, opts = {}) => {
+    if (opts.method && opts.method !== 'GET') return request(url, opts);
+    const key = JSON.stringify([url, opts]);
+    const existing = pending.get(key);
+    if (existing) return existing;
+
+    const result = request(url, opts).finally(() => pending.delete(key));
+    pending.set(key, result);
+    return result;
+  };
 }
 
 export function makeHttpCtx() {
   return {
     transport: 'http',
-    fetchJson,
-    fetchText,
+    fetchJson: sharePendingGets(fetchJson),
+    fetchText: sharePendingGets(fetchText),
   };
 }

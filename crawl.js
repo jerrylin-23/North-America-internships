@@ -2,7 +2,6 @@ import fs from 'fs';
 import { pathToFileURL } from 'node:url';
 import { makeHttpCtx } from './providers/_http.mjs';
 
-// Import providers
 import greenhouse from './providers/greenhouse.mjs';
 import ashby from './providers/ashby.mjs';
 import lever from './providers/lever.mjs';
@@ -25,7 +24,7 @@ const README_PATH = './README.md';
 
 const CONCURRENCY_LIMIT = 10;
 
-const providers = {
+const providers = [
   greenhouse,
   ashby,
   lever,
@@ -39,32 +38,30 @@ const providers = {
   apple,
   google,
   meta,
-  // Last: matches on an entry's `parser` block rather than a URL shape, so the
-  // URL-based providers above get first refusal.
-  'local-parser': localParser,
-};
+  localParser, // URL matches take precedence over the optional parser.
+];
 
-// API / Provider Detection Logic
-export function detectProvider(company) {
-  // 1. Explicit boards-api Greenhouse link in "api" field takes precedence
+function resolveBoard(company) {
   if (company.api && (company.api.includes('greenhouse') || company.api.includes('boards-api'))) {
-    return providers.greenhouse;
+    return { provider: greenhouse, endpoint: company.api };
   }
-
-  // 2. Otherwise run each provider's detect logic
-  for (const provider of Object.values(providers)) {
+  for (const provider of providers) {
     try {
       const hit = provider.detect(company);
-      if (hit) return provider;
+      if (hit) return { provider, endpoint: hit.url };
     } catch {
-      // Ignore detection errors
+      // A malformed URL must not prevent other boards from running.
     }
   }
-  return null;
+  return { provider: null, endpoint: company.careers_url };
+}
+
+export function detectProvider(company) {
+  return resolveBoard(company).provider;
 }
 
 // Early-career qualifier: internships, co-ops, plus new-grad / entry-level roles.
-const EARLY_CAREER = /\bintern(ship)?s?\b|\bco-?ops?\b|\bcoop\b|\bstudent\b|\bfellow(ship)?\b|\bnew[-\s]?grad(uate)?\b|\buniversity (graduate|grad|hire)\b|\bapprentice(ship)?\b|\bworking student\b|\bgraduate (program(me)?|scheme|engineer|developer|analyst)\b|\bentry[-\s]?level\b/i;
+const EARLY_CAREER = /\bintern(ship)?s?\b|\bco-?ops?\b|\bstudent\b|\bfellow(ship)?\b|\bnew[-\s]?grad(uate)?\b|\buniversity (graduate|grad|hire)\b|\bapprentice(ship)?\b|\bgraduate (program(me)?|scheme|engineer|developer|analyst)\b|\bentry[-\s]?level\b/i;
 
 // Technical role signal; SWE, ML/AI, data, research, systems, security, hardware, quant.
 // Restricts the tracker to engineering/science roles so business internships drop off.
@@ -74,47 +71,46 @@ const TECH_ROLE = /\b(software|swe|sde|develop(er|ment)|programmer|full[-\s]?sta
 // (e.g. "Business Development", "Sales Engineer", "Financial Data Analyst").
 const BUSINESS_EXCLUDE = /\b(tax|audit|accounting|actuar\w*|wealth|sales|marketing|recruit\w*|human resources|hr|legal|counsel|paralegal|financ\w*|procurement|underwriting|real estate|communications|public relations|administrative|receptionist|talent acquisition|business develop\w*|corporate develop\w*|supply chain|supply planning)\b/i;
 
-// North America tech early-career filter (accepts any open season/year).
 export function isTechEarlyCareerNA(job) {
   const title = job.title || '';
-  const location = (job.location || '').toLowerCase();
+  if (!EARLY_CAREER.test(title) || !TECH_ROLE.test(title) || BUSINESS_EXCLUDE.test(title)) return false;
 
-  // 1. Must be an early-career role (intern/co-op/new-grad/...) that is technical
-  //    and not a business function.
-  if (!EARLY_CAREER.test(title)) return false;
-  if (!TECH_ROLE.test(title)) return false;
-  if (BUSINESS_EXCLUDE.test(title)) return false;
-
-  // Require a named Canada/US location. Remote alone does not establish eligibility.
-  const isNorthAmerica = /(?:\b(united states|usa|us|canada)\b|\bu\.s\.(?:a\.?)?(?=\W|$))/i.test(location) ||
+  // Remote alone does not establish eligibility.
+  const location = job.location || '';
+  return /(?:\b(united states|usa|us|canada)\b|\bu\.s\.(?:a\.?)?(?=\W|$))/i.test(location) ||
     /\b(toronto|waterloo|kitchener|vancouver|montr[eé]al|ottawa|calgary|edmonton|winnipeg|qu[eé]bec|san francisco|new york|seattle|boston|chicago|austin|palo alto|mountain view|sunnyvale|los angeles|denver|atlanta|dallas|houston|pittsburgh|san jose|san diego|san mateo|redmond)\b/i.test(location) ||
-    /,\s*(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC|ON|BC|QC|AB|MB|SK|NS|NB|NL|PE|YT|NT|NU)(?=\s|[,;/)]|$)/.test(job.location || '') ||
+    /,\s*(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC|ON|BC|QC|AB|MB|SK|NS|NB|NL|PE|YT|NT|NU)(?=\s|[,;/)]|$)/.test(location) ||
     /\b(california|massachusetts|washington|ontario|british columbia|alberta|nova scotia|new brunswick|saskatchewan)\b/i.test(location);
-  if (!isNorthAmerica) return false;
-
-  return true;
 }
 
-// Use the provider endpoint so aliases cannot trigger duplicate board requests.
-export function uniqueBoards(companies) {
+function uniqueScans(companies) {
   const seen = new Set();
-  return companies.filter(company => {
-    const provider = detectProvider(company);
-    const endpoint = provider?.detect(company)?.url || company.careers_url;
-    const key = `${provider?.id}:${endpoint}:${company.query || ''}`;
-    if (seen.has(key)) return false;
+  const scans = [];
+  for (const company of companies) {
+    const { provider, endpoint } = resolveBoard(company);
+    const key = JSON.stringify([provider?.id, endpoint, company.query || '', company.domain || '']);
+    if (seen.has(key)) continue;
     seen.add(key);
-    return true;
-  });
+    scans.push({ company, provider });
+  }
+  return scans;
+}
+
+export function uniqueBoards(companies) {
+  return uniqueScans(companies).map(scan => scan.company);
 }
 
 export function mergeHistory(history, activeJobs, scannedCompanies, today) {
   const key = job => `${job.company}\n${job.url}`;
-  const active = new Map(activeJobs.filter(job => job.url).map(job => [key(job), job]));
+  const active = new Map();
+  for (const job of activeJobs) {
+    if (job.url) active.set(key(job), job);
+  }
   const merged = new Map();
   for (const job of history) {
-    const current = active.get(key(job));
-    merged.set(key(job), current
+    const id = key(job);
+    const current = active.get(id);
+    merged.set(id, current
       ? { ...job, ...current, status: 'Active' }
       : { ...job, status: scannedCompanies.has(job.company) ? 'Closed' : job.status });
   }
@@ -124,50 +120,44 @@ export function mergeHistory(history, activeJobs, scannedCompanies, today) {
   return [...merged.values()];
 }
 
-// Concurrency queue
 export async function runConcurrent(tasks, limit) {
-  const results = [];
-  const executing = new Set();
-  
-  for (const task of tasks) {
-    const p = Promise.resolve().then(() => task());
-    results.push(p);
-    executing.add(p);
-    const clean = () => executing.delete(p);
-    p.then(clean, clean);
-    if (executing.size >= limit) {
-      await Promise.race(executing);
+  const results = new Array(tasks.length);
+  let next = 0;
+  async function worker() {
+    while (next < tasks.length) {
+      const index = next++;
+      results[index] = await tasks[index]();
     }
   }
-  return Promise.all(results);
+  try {
+    await Promise.all(Array.from({ length: Math.min(Math.max(1, limit), tasks.length) }, worker));
+  } finally {
+    next = tasks.length; // Stop dispatching new work if a task throws.
+  }
+  return results;
 }
 
 async function main() {
   try {
     console.log("Starting 2027 North America Internship Scraper (using modular providers)...");
 
-    // Load companies
-    if (!fs.existsSync(COMPANIES_PATH)) {
-      throw new Error(`Companies list not found at ${COMPANIES_PATH}`);
-    }
-    const companies = uniqueBoards(JSON.parse(fs.readFileSync(COMPANIES_PATH, 'utf8')).filter(c => c.enabled));
-    console.log(`Loaded ${companies.length} active companies.`);
+    const companies = JSON.parse(fs.readFileSync(COMPANIES_PATH, 'utf8'));
+    const scans = uniqueScans(companies.filter(c => c.enabled));
+    console.log(`Loaded ${scans.length} active companies.`);
 
-    // Load history
+    const dryRun = process.argv.includes('--dry-run');
     let history = [];
-    if (fs.existsSync(HISTORY_PATH)) {
+    if (!dryRun && fs.existsSync(HISTORY_PATH)) {
       history = JSON.parse(fs.readFileSync(HISTORY_PATH, 'utf8'));
+      console.log(`Loaded ${history.length} jobs from history.`);
     }
-    console.log(`Loaded ${history.length} jobs from history.`);
 
     const activeJobs = [];
     const scannedCompanies = new Set();
     const ctx = makeHttpCtx();
     const scanResults = [];
 
-    // Build scraping tasks
-    const tasks = companies.map(company => async () => {
-      const provider = detectProvider(company);
+    const tasks = scans.map(({ company, provider }) => async () => {
       if (!provider) {
         console.warn(`[WARN] Skipping ${company.name}: no provider matched careers_url or api.`);
         scanResults.push({ company: company.name, status: 'unsupported' });
@@ -176,12 +166,11 @@ async function main() {
 
       try {
         const parsed = await provider.fetch(company, ctx);
-        const filtered = parsed.map(j => ({
-          title: j.title || '',
-          url: j.url || '',
-          company: company.name,
-          location: j.location || '',
-        })).filter(j => /^https?:\/\//.test(j.url) && isTechEarlyCareerNA(j));
+        const filtered = [];
+        for (const job of parsed) {
+          if (!/^https?:\/\//.test(job.url) || !isTechEarlyCareerNA(job)) continue;
+          filtered.push({ title: job.title, url: job.url, company: company.name, location: job.location });
+        }
 
         scanResults.push({ company: company.name, provider: provider.id, status: 'success', total: parsed.length, matched: filtered.length });
         activeJobs.push(...filtered);
@@ -193,7 +182,6 @@ async function main() {
       }
     });
 
-    // Run crawler
     try {
       await runConcurrent(tasks, CONCURRENCY_LIMIT);
     } finally {
@@ -201,11 +189,17 @@ async function main() {
     }
     console.log(`Finished scanning. Found ${activeJobs.length} active matching jobs.`);
 
-    // Merge with history
     const today = new Date().toISOString().split('T')[0];
-    
     fs.writeFileSync('./scan-report.json', JSON.stringify({ date: today, companies: scanResults }, null, 2));
     if (!scannedCompanies.size) throw new Error('No boards scanned successfully; history is unchanged.');
+    if (dryRun) {
+      console.log('Dry run complete. History and README are unchanged. See scan-report.json.');
+      return;
+    }
+    // History has no board ID. Only close missing jobs after all boards for that company succeeded.
+    for (const result of scanResults) {
+      if (result.status !== 'success') scannedCompanies.delete(result.company);
+    }
     history = mergeHistory(history, activeJobs, scannedCompanies, today);
 
     // Sort history (Active first, then by date added descending, then by company name)
@@ -219,17 +213,10 @@ async function main() {
       return a.company.localeCompare(b.company);
     });
 
-    if (process.argv.includes('--dry-run')) {
-      console.log('Dry run complete. History and README are unchanged. See scan-report.json.');
-      return;
-    }
-
-    // Save history
     fs.writeFileSync(HISTORY_PATH, JSON.stringify(history, null, 2));
     console.log(`Updated history file. Total records: ${history.length}`);
 
-    // Generate README.md
-    generateREADME(history, today, companies.length);
+    generateREADME(history, today, scans.length);
     console.log("README.md generated successfully!");
 
   } catch (error) {
@@ -239,15 +226,23 @@ async function main() {
 }
 
 export function generateREADME(jobs, dateStr, companyCount) {
-  const activeJobs = jobs.filter(j => j.status === 'Active');
-  const closedJobs = jobs.filter(j => j.status === 'Closed');
+  const activeJobs = [];
+  const closedJobs = [];
+  for (const j of jobs) {
+    const fields = `| **${j.company}** | ${j.title} | \`${j.location}\` |`;
+    if (j.status === 'Active') {
+      activeJobs.push(`${fields} 🟢 Active | [Apply ↗](${j.url}) | ${j.date_added} |`);
+    } else if (j.status === 'Closed') {
+      closedJobs.push(`${fields} 🔴 Closed | [Link ↗](${j.url}) | ${j.date_added} |`);
+    }
+  }
 
   const activeTable = activeJobs.length > 0
-    ? activeJobs.map(j => `| **${j.company}** | ${j.title} | \`${j.location}\` | 🟢 Active | [Apply ↗](${j.url}) | ${j.date_added} |`).join('\n')
+    ? activeJobs.join('\n')
     : '| - | *No active postings found yet. Scraper runs every 4 hours!* | - | - | - | - |';
 
   const closedTable = closedJobs.length > 0
-    ? closedJobs.map(j => `| **${j.company}** | ${j.title} | \`${j.location}\` | 🔴 Closed | [Link ↗](${j.url}) | ${j.date_added} |`).join('\n')
+    ? closedJobs.join('\n')
     : '| - | *No closed postings yet.* | - | - | - | - |';
 
   const content = `# 🍁 North America Tech Internships & Co-ops (Rolling)

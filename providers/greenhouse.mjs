@@ -1,8 +1,6 @@
 // @ts-check
 /** @typedef {import('./_types.js').Provider} Provider */
-
-// Greenhouse provider — hits the public boards-api JSON endpoint.
-// Handles both explicit `api:` URLs and auto-detection from `careers_url`.
+import { requireArray, toEpochMs } from './_jobs.mjs';
 
 const ALLOWED_GREENHOUSE_HOSTS = new Set([
   'boards-api.greenhouse.io',
@@ -27,21 +25,11 @@ function assertGreenhouseUrl(url) {
 
 /** @param {import('./_types.js').PortalEntry} entry */
 function resolveApiUrl(entry) {
-  if (entry.api) {
-    assertGreenhouseUrl(entry.api);
-    return entry.api;
-  }
+  if (entry.api) return assertGreenhouseUrl(entry.api);
   const url = entry.careers_url || '';
   const match = url.match(/job-boards(?:\.eu)?\.greenhouse\.io\/([^/?#]+)/);
   if (match) return `https://boards-api.greenhouse.io/v1/boards/${match[1]}/jobs`;
   return null;
-}
-
-// NaN-safe Date.parse — `|| undefined` would also coerce a valid epoch 0.
-function toEpochMs(value) {
-  if (!value) return undefined;
-  const parsed = Date.parse(value);
-  return Number.isNaN(parsed) ? undefined : parsed;
 }
 
 /** @type {Provider} */
@@ -60,18 +48,19 @@ export default {
   async fetch(entry, ctx) {
     const apiUrl = resolveApiUrl(entry);
     if (!apiUrl) throw new Error(`greenhouse: cannot derive API URL for ${entry.name}`);
-    assertGreenhouseUrl(apiUrl);
-    // redirect:'error' prevents SSRF via server-side redirects; combined with
-    // assertGreenhouseUrl above it guarantees the final hostname stays in the allowlist.
     const json = /** @type {any} */ (await ctx.fetchJson(apiUrl, { redirect: 'error' }));
-    if (!Array.isArray(json?.jobs)) throw new Error('greenhouse: invalid response');
-    const jobs = json.jobs;
-    return jobs.filter(/** @param {any} j */ j => j.absolute_url).map(/** @param {any} j */ j => ({
-      title: j.title || '',
-      url: j.absolute_url,
-      company: entry.name,
-      location: j.location?.name || '',
-      postedAt: toEpochMs(j.first_published),
-    }));
+    const jobs = requireArray(json?.jobs, 'greenhouse');
+    const results = [];
+    for (const job of jobs) {
+      if (!job.absolute_url) continue;
+      results.push({
+        title: job.title || '',
+        url: job.absolute_url,
+        company: entry.name,
+        location: job.location?.name || '',
+        postedAt: toEpochMs(job.first_published),
+      });
+    }
+    return results;
   },
 };

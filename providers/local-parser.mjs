@@ -16,29 +16,6 @@ function expandParserArg(value, entry) {
     .replaceAll('{company}', entry.name || '');
 }
 
-function getParserScriptPath(entry) {
-  const parser = entry.parser || {};
-  if (parser.script) return expandParserArg(parser.script, entry);
-
-  const args = Array.isArray(parser.args) ? parser.args : [];
-  const scriptArg = args.find(arg => {
-    const value = String(arg);
-    return !value.startsWith('-') && /\.(py|mjs|js|sh)$/.test(value);
-  });
-
-  return scriptArg ? expandParserArg(scriptArg, entry) : null;
-}
-
-function buildParserArgs(entry) {
-  const parser = entry.parser || {};
-  const args = [];
-
-  if (parser.script) args.push(parser.script);
-  if (Array.isArray(parser.args)) args.push(...parser.args);
-
-  return args.map(arg => expandParserArg(arg, entry));
-}
-
 function normalizeJobUrl(rawUrl, baseUrl) {
   if (!rawUrl) return '';
   try {
@@ -74,8 +51,9 @@ function normalizeParserJob(job, entry) {
 }
 
 async function runLocalParser(entry) {
-  const parser = entry.parser || {};
-  const args = buildParserArgs(entry);
+  const parser = entry.parser;
+  const args = Array.isArray(parser.args) ? parser.args.map(arg => expandParserArg(arg, entry)) : [];
+  if (parser.script) args.unshift(expandParserArg(parser.script, entry));
   const timeout = Number(parser.timeout_ms || LOCAL_PARSER_TIMEOUT_MS);
   const maxBuffer = Number(parser.max_buffer_bytes || LOCAL_PARSER_MAX_BUFFER_BYTES);
 
@@ -92,14 +70,17 @@ async function runLocalParser(entry) {
     throw new Error('local parser returned invalid JSON');
   }
 
-  const rawJobs = Array.isArray(payload) ? payload : payload.jobs || payload.results;
+  const rawJobs = Array.isArray(payload) ? payload : payload?.jobs || payload?.results;
   if (!Array.isArray(rawJobs)) {
     throw new Error('local parser JSON must be an array or contain jobs[]/results[]');
   }
 
-  return rawJobs
-    .map(job => normalizeParserJob(job, entry))
-    .filter(Boolean);
+  const jobs = [];
+  for (const raw of rawJobs) {
+    const job = normalizeParserJob(raw, entry);
+    if (job) jobs.push(job);
+  }
+  return jobs;
 }
 
 /** @type {Provider} */
@@ -107,15 +88,15 @@ export default {
   id: 'local-parser',
 
   detect(entry) {
-    if (!entry.parser?.command) return null;
-
-    const scriptPath = getParserScriptPath(entry);
-    if (scriptPath && !existsSync(scriptPath)) return null;
+    const parser = entry.parser;
+    if (!parser?.command) return null;
+    const script = parser.script || (Array.isArray(parser.args) && parser.args.find(
+      arg => typeof arg === 'string' && !arg.startsWith('-') && /\.(py|mjs|js|sh)$/.test(arg),
+    ));
+    if (script && !existsSync(expandParserArg(script, entry))) return null;
 
     return { url: entry.careers_url || 'local-parser' };
   },
 
-  async fetch(entry) {
-    return runLocalParser(entry);
-  },
+  fetch: runLocalParser,
 };
