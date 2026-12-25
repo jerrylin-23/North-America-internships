@@ -54,6 +54,21 @@ test('a short page before the reported total fails the scan', async () => {
   }), /incomplete scan/);
 });
 
+test('a page-0 total smaller than the returned page does not truncate pagination', async () => {
+  const offsets = [];
+  const jobs = await smartrecruiters.fetch(smartBoard, {
+    async fetchJson(url) {
+      const offset = Number(new URL(url).searchParams.get('offset'));
+      offsets.push(offset);
+      const count = offset === 0 ? 100 : 1;
+      const content = Array.from({ length: count }, (_, i) => ({ id: String(offset + i), name: 'Software Intern' }));
+      return { content, totalFound: 0 };
+    },
+  });
+  assert.deepEqual(offsets, [0, 100]);
+  assert.equal(jobs.length, 101);
+});
+
 test('Workday counts raw rows for offsets and keeps the query on each request', async () => {
   const jobs = await workday.fetch({ ...workdayBoard, query: 'intern' }, {
     async fetchJson(url, { method, body }) {

@@ -39,8 +39,8 @@ export async function* offsetPages(provider, pageSize, fetchPage) {
   for (let page = 0; page < MAX_PAGES; page++) {
     const offset = page * pageSize;
     const { items, total: reported } = await fetchPage(offset);
-    // Workday can return zero on subsequent pages.
-    if (page === 0 && Number.isFinite(reported)) total = reported;
+    // Workday can return zero on subsequent pages, and ignore invalid page-0 totals below page size.
+    if (page === 0 && Number.isFinite(reported) && reported >= items.length) total = reported;
     yield items;
     if (total !== undefined && offset + items.length >= total) return;
     if (items.length < pageSize) {
