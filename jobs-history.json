@@ -32,14 +32,6 @@
     "date_added": "2026-12-25"
   },
   {
-    "title": "AI Research Intern",
-    "url": "https://jobs.smartrecruiters.com/Intuitive/744000168821019",
-    "company": "Intuitive",
-    "location": "Sunnyvale, CA, United States",
-    "status": "Active",
-    "date_added": "2026-12-24"
-  },
-  {
     "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
     "company": "Databricks",
@@ -732,14 +724,6 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
     "company": "Microsoft",
     "location": "United States, Washington, Redmond",
-    "status": "Active",
-    "date_added": "2026-12-08"
-  },
-  {
-    "title": "2027 - AI and People Transformation Intern, NYC",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
-    "company": "MongoDB",
-    "location": "New York City",
     "status": "Active",
     "date_added": "2026-12-08"
   },
@@ -2616,14 +2600,6 @@
     "date_added": "2026-11-06"
   },
   {
-    "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
-    "company": "Waymo",
-    "location": "San Francisco, California, USA",
-    "status": "Active",
-    "date_added": "2026-11-06"
-  },
-  {
     "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210",
     "company": "Waymo",
@@ -3024,14 +3000,6 @@
     "date_added": "2026-10-30"
   },
   {
-    "title": "Intern - Structural Engineer - Summer 2027",
-    "url": "https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3",
-    "company": "Commonwealth Fusion Systems",
-    "location": "Devens, MA",
-    "status": "Active",
-    "date_added": "2026-10-30"
-  },
-  {
     "title": "Product Management Intern",
     "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Product-Management-Intern_UNI4358-1",
     "company": "HP",
@@ -3316,14 +3284,6 @@
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/DevOps-Co-Op_R267690",
     "company": "Analog Devices",
     "location": "US, MA, Boston",
-    "status": "Active",
-    "date_added": "2026-10-26"
-  },
-  {
-    "title": "Intern - EHS Engineer - Spring or Summer 2027",
-    "url": "https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea",
-    "company": "Commonwealth Fusion Systems",
-    "location": "Devens, MA",
     "status": "Active",
     "date_added": "2026-10-26"
   },
@@ -7760,6 +7720,14 @@
     "date_added": "2026-06-17"
   },
   {
+    "title": "AI Research Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000168821019",
+    "company": "Intuitive",
+    "location": "Sunnyvale, CA, United States",
+    "status": "Closed",
+    "date_added": "2026-12-24"
+  },
+  {
     "title": "Software Engineering Intern",
     "url": "https://jobs.smartrecruiters.com/Intuitive/744000167742699",
     "company": "Intuitive",
@@ -7852,6 +7820,14 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557114188",
     "company": "Microsoft",
     "location": "United States, Washington, Redmond",
+    "status": "Closed",
+    "date_added": "2026-12-08"
+  },
+  {
+    "title": "2027 - AI and People Transformation Intern, NYC",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+    "company": "MongoDB",
+    "location": "New York City",
     "status": "Closed",
     "date_added": "2026-12-08"
   },
@@ -8808,6 +8784,14 @@
     "date_added": "2026-11-06"
   },
   {
+    "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
+    "company": "Waymo",
+    "location": "San Francisco, California, USA",
+    "status": "Closed",
+    "date_added": "2026-11-06"
+  },
+  {
     "title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
     "company": "Waymo",
@@ -9068,6 +9052,14 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158818709",
     "company": "Bosch",
     "location": "Florence, KY, United States",
+    "status": "Closed",
+    "date_added": "2026-10-30"
+  },
+  {
+    "title": "Intern - Structural Engineer - Summer 2027",
+    "url": "https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3",
+    "company": "Commonwealth Fusion Systems",
+    "location": "Devens, MA",
     "status": "Closed",
     "date_added": "2026-10-30"
   },
@@ -9486,6 +9478,14 @@
     "location": "Seattle-WA-2nd Ave",
     "status": "Closed",
     "date_added": "2026-10-27"
+  },
+  {
+    "title": "Intern - EHS Engineer - Spring or Summer 2027",
+    "url": "https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea",
+    "company": "Commonwealth Fusion Systems",
+    "location": "Devens, MA",
+    "status": "Closed",
+    "date_added": "2026-10-26"
   },
   {
     "title": "Intern - Cryogenics Engineer - Spring 2027",
