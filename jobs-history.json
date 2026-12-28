@@ -392,14 +392,6 @@
     "date_added": "2026-12-16"
   },
   {
-    "title": "Research Intern - AI GPU Optimization for Inference",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
-    "status": "Active",
-    "date_added": "2026-12-16"
-  },
-  {
     "title": "Research Intern - Efficient AI",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
     "company": "Microsoft",
@@ -466,14 +458,6 @@
   {
     "title": "Research Intern - Quantum Error Correction",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
-    "status": "Active",
-    "date_added": "2026-12-13"
-  },
-  {
-    "title": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052",
     "company": "Microsoft",
     "location": "United States, Washington, Redmond",
     "status": "Active",
@@ -898,14 +882,6 @@
   {
     "title": "Research Intern - AI-Assisted Hardware Design and Security",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
-    "status": "Active",
-    "date_added": "2026-12-04"
-  },
-  {
-    "title": "Research Intern - Cryptography",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
     "company": "Microsoft",
     "location": "United States, Washington, Redmond",
     "status": "Active",
@@ -1664,14 +1640,6 @@
     "date_added": "2026-11-21"
   },
   {
-    "title": "Research Intern - AI Coding Agents",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
-    "status": "Active",
-    "date_added": "2026-11-21"
-  },
-  {
     "title": "Research Intern - AI Safety, Alignment, and Post-Training",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
     "company": "Microsoft",
@@ -2188,14 +2156,6 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161339309",
     "company": "Bosch",
     "location": "Sunnyvale, California, United States",
-    "status": "Active",
-    "date_added": "2026-11-12"
-  },
-  {
-    "title": "Research Scientist Intern, TPU(PhD)",
-    "url": "https://www.metacareers.com/jobs/2690374264750493/",
-    "company": "Meta",
-    "location": "Menlo Park, CA",
     "status": "Active",
     "date_added": "2026-11-12"
   },
@@ -7816,6 +7776,14 @@
     "date_added": "2026-12-16"
   },
   {
+    "title": "Research Intern - AI GPU Optimization for Inference",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
+    "status": "Closed",
+    "date_added": "2026-12-16"
+  },
+  {
     "title": "Security Research: Internship Opportunities, SPEAR Team",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
     "company": "Microsoft",
@@ -7830,6 +7798,14 @@
     "location": "New York - New York",
     "status": "Closed",
     "date_added": "2026-12-15"
+  },
+  {
+    "title": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
+    "status": "Closed",
+    "date_added": "2026-12-13"
   },
   {
     "title": "Motorsport Engineering Internship - 2027",
@@ -7916,6 +7892,14 @@
     "url": "https://www.metacareers.com/jobs/2080894872740181/",
     "company": "Meta",
     "location": "Redmond, WA",
+    "status": "Closed",
+    "date_added": "2026-12-04"
+  },
+  {
+    "title": "Research Intern - Cryptography",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
     "status": "Closed",
     "date_added": "2026-12-04"
   },
@@ -8140,6 +8124,14 @@
     "url": "https://jobs.smartrecruiters.com/Intuitive/744000162832659",
     "company": "Intuitive",
     "location": "Sunnyvale, CA, United States",
+    "status": "Closed",
+    "date_added": "2026-11-21"
+  },
+  {
+    "title": "Research Intern - AI Coding Agents",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
     "status": "Closed",
     "date_added": "2026-11-21"
   },
@@ -8508,6 +8500,14 @@
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Analog-Design-Engineering-Intern_R267446",
     "company": "Analog Devices",
     "location": "Canada, Ottawa",
+    "status": "Closed",
+    "date_added": "2026-11-12"
+  },
+  {
+    "title": "Research Scientist Intern, TPU(PhD)",
+    "url": "https://www.metacareers.com/jobs/2690374264750493/",
+    "company": "Meta",
+    "location": "Menlo Park, CA",
     "status": "Closed",
     "date_added": "2026-11-12"
   },

@@ -1,8 +1,8 @@
 # 🍁 North America Tech Internships & Co-ops (Rolling)
 
 [![Scraper Status](https://img.shields.io/badge/scraper-automated-blueviolet?style=flat-square)](https://github.com/jerrylin-23/2027-canada-internships/actions)
-[![Active Postings](https://img.shields.io/badge/active%20postings-975-green?style=flat-square)](#-active-postings-975)
-[![Last Scanned](https://img.shields.io/badge/last%20scanned-2026-12-27-blue?style=flat-square)](https://github.com/jerrylin-23/2027-canada-internships)
+[![Active Postings](https://img.shields.io/badge/active%20postings-970-green?style=flat-square)](#-active-postings-970)
+[![Last Scanned](https://img.shields.io/badge/last%20scanned-2026-12-28-blue?style=flat-square)](https://github.com/jerrylin-23/2027-canada-internships)
 [![GitHub stars](https://img.shields.io/github/stars/jerrylin-23/2027-canada-internships?style=social)](https://github.com/jerrylin-23/2027-canada-internships/stargazers)
 
 An automated repository tracking Software Engineering (SWE), Machine Learning (ML), Data Science (DS), Quantitative Research/Trading, and Product Management internships & co-ops in Canada and the United States (Rolling & Year-Round).
@@ -12,7 +12,7 @@ An automated repository tracking Software Engineering (SWE), Machine Learning (M
 
 ---
 
-## 📈 Active Postings (975)
+## 📈 Active Postings (970)
 
 | Company | Role | Location | Status | Link | Date Added |
 |---------|------|----------|--------|------|------------|
@@ -65,7 +65,6 @@ An automated repository tracking Software Engineering (SWE), Machine Learning (M
 | **Meta** | Research Intern, Optical and Display Systems Research (PhD) | `Redmond, WA` | 🟢 Active | [Apply ↗](https://www.metacareers.com/jobs/1198735375923955/) | 2026-12-16 |
 | **Meta** | Research Intern, On-Chip Laser Beam Scanning for Display and Sensing (PhD) | `Sunnyvale, CA` | 🟢 Active | [Apply ↗](https://www.metacareers.com/jobs/1753601116368347/) | 2026-12-16 |
 | **Meta** | Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD) | `Menlo Park, CA` | 🟢 Active | [Apply ↗](https://www.metacareers.com/jobs/1019098644606906/) | 2026-12-16 |
-| **Microsoft** | Research Intern - AI GPU Optimization for Inference | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557138831) | 2026-12-16 |
 | **Microsoft** | Research Intern - Efficient AI | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557139312) | 2026-12-16 |
 | **Microsoft** | Research Intern - Data Accelerator Pathfinding | `United States, Oregon, Hillsboro; United States, California, Mountain View` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557138196) | 2026-12-16 |
 | **Salesforce** | Summer 2027 Intern - Slack Research, PhD | `California - San Francisco` | 🟢 Active | [Apply ↗](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1) | 2026-12-16 |
@@ -75,7 +74,6 @@ An automated repository tracking Software Engineering (SWE), Machine Learning (M
 | **Microsoft** | Research Intern - Compiler and Runtime Optimization of LLM Inference | `United States, California, Mountain View; United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557132582) | 2026-12-13 |
 | **Microsoft** | Research Intern - OneDrive and SharePoint | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557136624) | 2026-12-13 |
 | **Microsoft** | Research Intern - Quantum Error Correction | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557132215) | 2026-12-13 |
-| **Microsoft** | Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557132052) | 2026-12-13 |
 | **Amazon** | Associate Engagement Manager Intern- National Security, AWS Professional Services | `Arlington, Virginia, USA` | 🟢 Active | [Apply ↗](https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services) | 2026-12-12 |
 | **Meta** | Research Scientist Intern, Machine Perception for Input and Interaction (PhD) | `Redmond, WA; Menlo Park, CA; Burlingame, CA` | 🟢 Active | [Apply ↗](https://www.metacareers.com/jobs/1129574636745960/) | 2026-12-12 |
 | **Pinterest** | Product Manager Intern 2027 (USA) | `San Francisco, CA, US` | 🟢 Active | [Apply ↗](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | 2026-12-12 |
@@ -129,7 +127,6 @@ An automated repository tracking Software Engineering (SWE), Machine Learning (M
 | **Amazon** | Software Engineering Intern | `San Francisco, California, USA` | 🟢 Active | [Apply ↗](https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern) | 2026-12-04 |
 | **Bosch** | Manufacturing Engineering/Operations Co-op - Spring 2027 | `Pineville, NC, United States` | 🟢 Active | [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000165317827) | 2026-12-04 |
 | **Microsoft** | Research Intern - AI-Assisted Hardware Design and Security | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557113289) | 2026-12-04 |
-| **Microsoft** | Research Intern - Cryptography | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557114581) | 2026-12-04 |
 | **Microsoft** | Research Intern - AI for Digital Fabrication: Models, Materials and Machines | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557114605) | 2026-12-04 |
 | **Microsoft** | UX Research: Intern Opportunities for University Students | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557078227) | 2026-12-04 |
 | **Microsoft** | UX Engineer: Intern Opportunities for University Students | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557078228) | 2026-12-04 |
@@ -224,7 +221,6 @@ An automated repository tracking Software Engineering (SWE), Machine Learning (M
 | **Microsoft** | Research Intern - Firmware Security | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557075140) | 2026-11-21 |
 | **Microsoft** | Research Intern - Self-Improving & Secure AI Agents - Microsoft Research | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557075136) | 2026-11-21 |
 | **Microsoft** | Security Research: PhD Internship Opportunities | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557074642) | 2026-11-21 |
-| **Microsoft** | Research Intern - AI Coding Agents | `United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557073416) | 2026-11-21 |
 | **Microsoft** | Research Intern - AI Safety, Alignment, and Post-Training | `United States, Washington, Redmond; United States, California, Mountain View` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557076142) | 2026-11-21 |
 | **SpaceX** | New Graduate Engineer, Propulsion (Raptor) | `Hawthorne, CA` | 🟢 Active | [Apply ↗](https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002) | 2026-11-21 |
 | **SpaceX** | New Graduate Engineer, Electrical (Starfall) | `Hawthorne, CA` | 🟢 Active | [Apply ↗](https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002) | 2026-11-21 |
@@ -290,7 +286,6 @@ An automated repository tracking Software Engineering (SWE), Machine Learning (M
 | **Analog Devices** | Mechanical Engineer - Advanced Robotics Intern | `US, MA, Wilmington` | 🟢 Active | [Apply ↗](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Mechanical-Engineer---Advanced-Robotics-Intern_R268505) | 2026-11-12 |
 | **Analog Devices** | Product Engineering (Prod Dev) Intern | `Canada, Ottawa` | 🟢 Active | [Apply ↗](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447) | 2026-11-12 |
 | **Bosch** | AI Research Intern – Time Series Foundation Models | `Sunnyvale, California, United States` | 🟢 Active | [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000161339309) | 2026-11-12 |
-| **Meta** | Research Scientist Intern, TPU(PhD) | `Menlo Park, CA` | 🟢 Active | [Apply ↗](https://www.metacareers.com/jobs/2690374264750493/) | 2026-11-12 |
 | **Astranis** | Embedded Software Developer, Network/Payload Intern (Summer 2027) | `San Francisco` | 🟢 Active | [Apply ↗](https://job-boards.greenhouse.io/astranis/jobs/4704569006) | 2026-11-11 |
 | **KLA** | Electrical Engineering Intern | `Ann Arbor, MI` | 🟢 Active | [Apply ↗](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897-2) | 2026-11-11 |
 | **Meta** | Research Scientist Intern, LLM Memory and Skills (PhD) | `Bellevue, WA; Seattle, WA; New York, NY` | 🟢 Active | [Apply ↗](https://www.metacareers.com/jobs/1676116714093186/) | 2026-11-11 |
@@ -1008,14 +1003,16 @@ Amazon, Meta and NVIDIA are now scraped, so their live roles appear in the table
 
 ---
 
-## 🔒 Closed Postings (1233)
+## 🔒 Closed Postings (1238)
 
 | Company | Role | Location | Status | Link | Date Added |
 |---------|------|----------|--------|------|------------|
 | **Intuitive** | Software Engineering Intern | `Sunnyvale, CA, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/Intuitive/744000167742699) | 2026-12-17 |
 | **Meta** | Research Intern, Machine Perception for Input and Interaction (PhD) | `Sunnyvale, CA` | 🔴 Closed | [Link ↗](https://www.metacareers.com/jobs/2621256928341063/) | 2026-12-16 |
+| **Microsoft** | Research Intern - AI GPU Optimization for Inference | `United States, Washington, Redmond` | 🔴 Closed | [Link ↗](https://apply.careers.microsoft.com/careers/job/1970393557138831) | 2026-12-16 |
 | **Microsoft** | Security Research: Internship Opportunities, SPEAR Team | `United States, Washington, Redmond` | 🔴 Closed | [Link ↗](https://apply.careers.microsoft.com/careers/job/1970393557114594) | 2026-12-16 |
 | **Salesforce** | Summer 2027 Intern - AI Builder | `New York - New York` | 🔴 Closed | [Link ↗](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) | 2026-12-15 |
+| **Microsoft** | Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms | `United States, Washington, Redmond` | 🔴 Closed | [Link ↗](https://apply.careers.microsoft.com/careers/job/1970393557132052) | 2026-12-13 |
 | **Bosch** | Motorsport Engineering Internship - 2027 | `Farmington Hills, MI, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/BoschGroup/744000166537239) | 2026-12-11 |
 | **Amazon** | Robotics - Software Development Engineer Intern | `Toronto, Ontario, CAN` | 🔴 Closed | [Link ↗](https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern) | 2026-12-10 |
 | **Waymo** | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation | `Mountain View, California, United States` | 🔴 Closed | [Link ↗](https://careers.withwaymo.com/jobs?gh_jid=8465430) | 2026-12-10 |
@@ -1027,6 +1024,7 @@ Amazon, Meta and NVIDIA are now scraped, so their live roles appear in the table
 | **Waymo** | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer | `Mountain View, California` | 🔴 Closed | [Link ↗](https://careers.withwaymo.com/jobs?gh_jid=8458009) | 2026-12-07 |
 | **Meta** | Research Scientist Intern, Agentic Robot Policy (PhD) | `Redmond, WA` | 🔴 Closed | [Link ↗](https://www.metacareers.com/jobs/2145755106044175/) | 2026-12-04 |
 | **Meta** | Research Scientist Intern, Robotics Sim-to-Real Learning (PhD) | `Redmond, WA` | 🔴 Closed | [Link ↗](https://www.metacareers.com/jobs/2080894872740181/) | 2026-12-04 |
+| **Microsoft** | Research Intern - Cryptography | `United States, Washington, Redmond` | 🔴 Closed | [Link ↗](https://apply.careers.microsoft.com/careers/job/1970393557114581) | 2026-12-04 |
 | **Rivian and Volkswagen Group Technologies** | Mechanical Lab Engineering Intern (May/June - December 2027) | `Palo Alto, California` | 🔴 Closed | [Link ↗](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61) | 2026-12-04 |
 | **Spotify** | 2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City) | `New York, NY` | 🔴 Closed | [Link ↗](https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56) | 2026-12-04 |
 | **Spotify** | 2027 Summer Internship, Research Scientist - PhD, Personalization (New York City) | `New York, NY` | 🔴 Closed | [Link ↗](https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94) | 2026-12-04 |
@@ -1055,6 +1053,7 @@ Amazon, Meta and NVIDIA are now scraped, so their live roles appear in the table
 | **Cisco** | Data Science Analyst II (Intern) – Untied States | `San Jose, California, US` | 🔴 Closed | [Link ↗](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Data-Science-Analyst-II--Intern----Untied-States_2032691) | 2026-11-21 |
 | **Commonwealth Fusion Systems** | Intern - Molten Salt Blanket Engineer - Summer 2027 | `Devens, MA` | 🔴 Closed | [Link ↗](https://jobs.lever.co/cfsenergy/83ca56d7-f142-4ecc-af72-5484519eaf08) | 2026-11-21 |
 | **Intuitive** | Data Engineering Intern | `Sunnyvale, CA, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/Intuitive/744000162832659) | 2026-11-21 |
+| **Microsoft** | Research Intern - AI Coding Agents | `United States, Washington, Redmond` | 🔴 Closed | [Link ↗](https://apply.careers.microsoft.com/careers/job/1970393557073416) | 2026-11-21 |
 | **Microsoft** | Solution Engineering Internship Opportunities | `Canada, Ontario, Toronto` | 🔴 Closed | [Link ↗](https://apply.careers.microsoft.com/careers/job/1970393557045545) | 2026-11-21 |
 | **ServiceNow** | Security Software Engineer Intern | `Kirkland, Washington, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/ServiceNow/744000162827365) | 2026-11-21 |
 | **Lucid Motors** | Product Security Engineering Intern, Summer 2027 | `Newark, CA` | 🔴 Closed | [Link ↗](https://lucidmotors.com/careers/search/5290941007?gh_jid=5290941007) | 2026-11-20 |
@@ -1101,6 +1100,7 @@ Amazon, Meta and NVIDIA are now scraped, so their live roles appear in the table
 | **Zoox** | Contract Student Worker - Software Engineer (20/hrs week) | `Foster City, CA` | 🔴 Closed | [Link ↗](https://jobs.lever.co/zoox/116fa648-0397-47b5-a7ab-08d7f96594b3) | 2026-11-13 |
 | **Zoox** | Contract Student Worker - Machine Learning Engineer | `Boston, MA` | 🔴 Closed | [Link ↗](https://jobs.lever.co/zoox/79cd1de5-c540-4917-8820-960f65fb8f9e) | 2026-11-13 |
 | **Analog Devices** | Analog Design Engineering Intern | `Canada, Ottawa` | 🔴 Closed | [Link ↗](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Analog-Design-Engineering-Intern_R267446) | 2026-11-12 |
+| **Meta** | Research Scientist Intern, TPU(PhD) | `Menlo Park, CA` | 🔴 Closed | [Link ↗](https://www.metacareers.com/jobs/2690374264750493/) | 2026-11-12 |
 | **ServiceNow** | Assoc Detection Engineering Intern  | `Kirkland, Washington, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/ServiceNow/744000161210069) | 2026-11-12 |
 | **ServiceNow** | Assoc Security Engineering & Automation Intern  | `Santa Clara, CALIFORNIA, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/ServiceNow/744000161209810) | 2026-11-12 |
 | **ServiceNow** | Assoc AI Engineering (Cloud Security Automation) Intern | `Santa Clara, CALIFORNIA, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/ServiceNow/744000161209600) | 2026-11-12 |
