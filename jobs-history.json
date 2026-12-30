@@ -1,5 +1,13 @@
 [
   {
+    "title": "Research Intern - AI Frameworks",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
+    "status": "Active",
+    "date_added": "2026-12-30"
+  },
+  {
     "title": "Intern - Microwave Engineer - Summer 2027",
     "url": "https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77",
     "company": "Commonwealth Fusion Systems",
@@ -400,18 +408,18 @@
     "date_added": "2026-12-16"
   },
   {
-    "title": "Research Intern - Efficient AI",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
-    "status": "Active",
-    "date_added": "2026-12-16"
-  },
-  {
     "title": "Research Intern - Data Accelerator Pathfinding",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
     "company": "Microsoft",
     "location": "United States, Oregon, Hillsboro; United States, California, Mountain View",
+    "status": "Active",
+    "date_added": "2026-12-16"
+  },
+  {
+    "title": "Research Intern - AI GPU Optimization for Inference",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
     "status": "Active",
     "date_added": "2026-12-16"
   },
@@ -466,6 +474,14 @@
   {
     "title": "Research Intern - Quantum Error Correction",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
+    "status": "Active",
+    "date_added": "2026-12-13"
+  },
+  {
+    "title": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052",
     "company": "Microsoft",
     "location": "United States, Washington, Redmond",
     "status": "Active",
@@ -924,6 +940,14 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
     "company": "Microsoft",
     "location": "United States, Washington, Redmond; United States, Massachusetts, Cambridge",
+    "status": "Active",
+    "date_added": "2026-12-04"
+  },
+  {
+    "title": "Research Intern - Cryptography",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
     "status": "Active",
     "date_added": "2026-12-04"
   },
@@ -1528,24 +1552,8 @@
     "date_added": "2026-11-21"
   },
   {
-    "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
-    "company": "Microsoft",
-    "location": "United States, California, Mountain View; United States, Washington, Redmond",
-    "status": "Active",
-    "date_added": "2026-11-21"
-  },
-  {
     "title": "Research Intern - MSR Software-Hardware Co-design",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
-    "status": "Active",
-    "date_added": "2026-11-21"
-  },
-  {
-    "title": "Research Intern - Quantum Applications",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
     "company": "Microsoft",
     "location": "United States, Washington, Redmond",
     "status": "Active",
@@ -1644,6 +1652,14 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
     "company": "Microsoft",
     "location": "United States, Washington, Redmond; United States, California, Mountain View",
+    "status": "Active",
+    "date_added": "2026-11-21"
+  },
+  {
+    "title": "Research Intern - AI Coding Agents",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
     "status": "Active",
     "date_added": "2026-11-21"
   },
@@ -2456,14 +2472,6 @@
     "date_added": "2026-11-07"
   },
   {
-    "title": "Research Intern - AI & Human Systems",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557056017",
-    "company": "Microsoft",
-    "location": "United States, New York, New York; United States, Massachusetts, Cambridge",
-    "status": "Active",
-    "date_added": "2026-11-07"
-  },
-  {
     "title": "New Graduate Engineer, Mechanical",
     "url": "https://boards.greenhouse.io/spacex/jobs/8933711002?gh_jid=8933711002",
     "company": "SpaceX",
@@ -2832,26 +2840,10 @@
     "date_added": "2026-11-04"
   },
   {
-    "title": "Research Intern - Speech Processing",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
-    "status": "Active",
-    "date_added": "2026-11-04"
-  },
-  {
     "title": "Research Intern - Coding Agents & Post-Training Optimization",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557053024",
     "company": "Microsoft",
     "location": "United States, Washington, Redmond",
-    "status": "Active",
-    "date_added": "2026-11-04"
-  },
-  {
-    "title": "Research Intern - Office of Applied Research",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond; United States, New York, New York",
     "status": "Active",
     "date_added": "2026-11-04"
   },
@@ -3164,14 +3156,6 @@
     "url": "https://www.metacareers.com/jobs/2368433610564528/",
     "company": "Meta",
     "location": "Redmond, WA",
-    "status": "Active",
-    "date_added": "2026-10-28"
-  },
-  {
-    "title": "Design Verification Engineer, New Grad",
-    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6236595004",
-    "company": "SambaNova",
-    "location": "San Jose, California, United States",
     "status": "Active",
     "date_added": "2026-10-28"
   },
@@ -7760,8 +7744,8 @@
     "date_added": "2026-12-16"
   },
   {
-    "title": "Research Intern - AI GPU Optimization for Inference",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+    "title": "Research Intern - Efficient AI",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
     "company": "Microsoft",
     "location": "United States, Washington, Redmond",
     "status": "Closed",
@@ -7782,14 +7766,6 @@
     "location": "New York - New York",
     "status": "Closed",
     "date_added": "2026-12-15"
-  },
-  {
-    "title": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
-    "status": "Closed",
-    "date_added": "2026-12-13"
   },
   {
     "title": "Motorsport Engineering Internship - 2027",
@@ -7884,14 +7860,6 @@
     "url": "https://www.metacareers.com/jobs/2080894872740181/",
     "company": "Meta",
     "location": "Redmond, WA",
-    "status": "Closed",
-    "date_added": "2026-12-04"
-  },
-  {
-    "title": "Research Intern - Cryptography",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
-    "company": "Microsoft",
-    "location": "United States, Washington, Redmond",
     "status": "Closed",
     "date_added": "2026-12-04"
   },
@@ -8120,8 +8088,16 @@
     "date_added": "2026-11-21"
   },
   {
-    "title": "Research Intern - AI Coding Agents",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
+    "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
+    "company": "Microsoft",
+    "location": "United States, California, Mountain View; United States, Washington, Redmond",
+    "status": "Closed",
+    "date_added": "2026-11-21"
+  },
+  {
+    "title": "Research Intern - Quantum Applications",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
     "company": "Microsoft",
     "location": "United States, Washington, Redmond",
     "status": "Closed",
@@ -8704,6 +8680,14 @@
     "date_added": "2026-11-08"
   },
   {
+    "title": "Research Intern - AI & Human Systems",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557056017",
+    "company": "Microsoft",
+    "location": "United States, New York, New York; United States, Massachusetts, Cambridge",
+    "status": "Closed",
+    "date_added": "2026-11-07"
+  },
+  {
     "title": "2027 Summer Intern - Supplier Development Engineer - 6463",
     "url": "https://jobs.lever.co/shieldai/a2bb6f71-abcf-4938-a3a2-803b5d7c0753",
     "company": "Shield AI",
@@ -8884,6 +8868,22 @@
     "url": "https://www.metacareers.com/jobs/1450222650641899/",
     "company": "Meta",
     "location": "Sunnyvale, CA",
+    "status": "Closed",
+    "date_added": "2026-11-04"
+  },
+  {
+    "title": "Research Intern - Speech Processing",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond",
+    "status": "Closed",
+    "date_added": "2026-11-04"
+  },
+  {
+    "title": "Research Intern - Office of Applied Research",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
+    "company": "Microsoft",
+    "location": "United States, Washington, Redmond; United States, New York, New York",
     "status": "Closed",
     "date_added": "2026-11-04"
   },
@@ -9276,6 +9276,14 @@
     "url": "https://jobs.smartrecruiters.com/Intuitive/744000158334809",
     "company": "Intuitive",
     "location": "Blacksburg, VA, United States",
+    "status": "Closed",
+    "date_added": "2026-10-28"
+  },
+  {
+    "title": "Design Verification Engineer, New Grad",
+    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6236595004",
+    "company": "SambaNova",
+    "location": "San Jose, California, United States",
     "status": "Closed",
     "date_added": "2026-10-28"
   },
