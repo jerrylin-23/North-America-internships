@@ -1,7 +1,7 @@
 # 🍁 North America Tech Internships & Co-ops (Rolling)
 
 [![Scraper Status](https://img.shields.io/badge/scraper-automated-blueviolet?style=flat-square)](https://github.com/jerrylin-23/2027-canada-internships/actions)
-[![Active Postings](https://img.shields.io/badge/active%20postings-965-green?style=flat-square)](#-active-postings-965)
+[![Active Postings](https://img.shields.io/badge/active%20postings-962-green?style=flat-square)](#-active-postings-962)
 [![Last Scanned](https://img.shields.io/badge/last%20scanned-2026-12-30-blue?style=flat-square)](https://github.com/jerrylin-23/2027-canada-internships)
 [![GitHub stars](https://img.shields.io/github/stars/jerrylin-23/2027-canada-internships?style=social)](https://github.com/jerrylin-23/2027-canada-internships/stargazers)
 
@@ -12,7 +12,7 @@ An automated repository tracking Software Engineering (SWE), Machine Learning (M
 
 ---
 
-## 📈 Active Postings (965)
+## 📈 Active Postings (962)
 
 | Company | Role | Location | Status | Link | Date Added |
 |---------|------|----------|--------|------|------------|
@@ -28,7 +28,6 @@ An automated repository tracking Software Engineering (SWE), Machine Learning (M
 | **Waymo** | 2027 Summer Intern,  MS/PhD, Machine Learning Intern | `Mountain View, California` | 🟢 Active | [Apply ↗](https://careers.withwaymo.com/jobs?gh_jid=8508232) | 2026-12-23 |
 | **Airbnb** | Data Science Intern, Guest & Host (PhD) | `San Francisco, CA` | 🟢 Active | [Apply ↗](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) | 2026-12-22 |
 | **Bosch** | AI/ML: Foundation Models - Intern | `Sunnyvale, CA, United States` | 🟢 Active | [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) | 2026-12-22 |
-| **Bosch** | Software Engineering Intern – Agentic AI Platform | `Sunnyvale, CA, United States` | 🟢 Active | [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) | 2026-12-22 |
 | **Intuitive** | Computer Vision Software Engineering Intern | `Sunnyvale, CA, United States` | 🟢 Active | [Apply ↗](https://jobs.smartrecruiters.com/Intuitive/744000168572679) | 2026-12-22 |
 | **Lucid Motors** | AME Intern - Logistics Engineering | `Phoenix, AZ` | 🟢 Active | [Apply ↗](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) | 2026-12-22 |
 | **Microsoft** | Research Intern - MSR AI Interaction and Learning | `United States, California, Mountain View; United States, Washington, Redmond` | 🟢 Active | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557141753) | 2026-12-22 |
@@ -287,7 +286,6 @@ An automated repository tracking Software Engineering (SWE), Machine Learning (M
 | **Zoox** | Systems & Safety Engineering Intern [Summer 2027] | `Foster City, CA` | 🟢 Active | [Apply ↗](https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f) | 2026-11-13 |
 | **Analog Devices** | Mechanical Engineer - Advanced Robotics Intern | `US, MA, Wilmington` | 🟢 Active | [Apply ↗](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Mechanical-Engineer---Advanced-Robotics-Intern_R268505) | 2026-11-12 |
 | **Analog Devices** | Product Engineering (Prod Dev) Intern | `Canada, Ottawa` | 🟢 Active | [Apply ↗](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447) | 2026-11-12 |
-| **Bosch** | AI Research Intern – Time Series Foundation Models | `Sunnyvale, California, United States` | 🟢 Active | [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000161339309) | 2026-11-12 |
 | **Astranis** | Embedded Software Developer, Network/Payload Intern (Summer 2027) | `San Francisco` | 🟢 Active | [Apply ↗](https://job-boards.greenhouse.io/astranis/jobs/4704569006) | 2026-11-11 |
 | **KLA** | Electrical Engineering Intern | `Ann Arbor, MI` | 🟢 Active | [Apply ↗](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897-2) | 2026-11-11 |
 | **Meta** | Research Scientist Intern, LLM Memory and Skills (PhD) | `Bellevue, WA; Seattle, WA; New York, NY` | 🟢 Active | [Apply ↗](https://www.metacareers.com/jobs/1676116714093186/) | 2026-11-11 |
@@ -796,7 +794,6 @@ An automated repository tracking Software Engineering (SWE), Machine Learning (M
 | **Point72** | Machine Learning Researcher - Intern | `New York` | 🟢 Active | [Apply ↗](https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002) | 2026-09-20 |
 | **Point72** | Quantitative Researcher Intern | `New York` | 🟢 Active | [Apply ↗](https://boards.greenhouse.io/point72/jobs/7586061002?gh_jid=7586061002) | 2026-09-20 |
 | **Point72** | Quantitative Research Intern | `New York, Seattle` | 🟢 Active | [Apply ↗](https://boards.greenhouse.io/point72/jobs/7297667002?gh_jid=7297667002) | 2026-09-20 |
-| **Point72** | Quantitative Research Intern (NLP) | `New York` | 🟢 Active | [Apply ↗](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) | 2026-09-20 |
 | **Point72** | Quantitative Software Developer Intern | `New York` | 🟢 Active | [Apply ↗](https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002) | 2026-09-20 |
 | **Point72** | Summer 2027 Quantitative Research Internship | `New York` | 🟢 Active | [Apply ↗](https://boards.greenhouse.io/point72/jobs/7297642002?gh_jid=7297642002) | 2026-09-20 |
 | **Robinhood** | Security Risk Management Intern (Summer 2027) | `Menlo Park, CA` | 🟢 Active | [Apply ↗](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970) | 2026-09-20 |
@@ -998,11 +995,12 @@ Amazon, Meta and NVIDIA are now scraped, so their live roles appear in the table
 
 ---
 
-## 🔒 Closed Postings (1246)
+## 🔒 Closed Postings (1249)
 
 | Company | Role | Location | Status | Link | Date Added |
 |---------|------|----------|--------|------|------------|
 | **Intuitive** | AI Research Intern | `Sunnyvale, CA, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/Intuitive/744000168821019) | 2026-12-24 |
+| **Bosch** | Software Engineering Intern – Agentic AI Platform | `Sunnyvale, CA, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) | 2026-12-22 |
 | **Intuitive** | Software Engineering Intern | `Sunnyvale, CA, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/Intuitive/744000167742699) | 2026-12-17 |
 | **Meta** | Research Intern, Machine Perception for Input and Interaction (PhD) | `Sunnyvale, CA` | 🔴 Closed | [Link ↗](https://www.metacareers.com/jobs/2621256928341063/) | 2026-12-16 |
 | **Microsoft** | Research Intern - Efficient AI | `United States, Washington, Redmond` | 🔴 Closed | [Link ↗](https://apply.careers.microsoft.com/careers/job/1970393557139312) | 2026-12-16 |
@@ -1096,6 +1094,7 @@ Amazon, Meta and NVIDIA are now scraped, so their live roles appear in the table
 | **Zoox** | Contract Student Worker - Software Engineer (20/hrs week) | `Foster City, CA` | 🔴 Closed | [Link ↗](https://jobs.lever.co/zoox/116fa648-0397-47b5-a7ab-08d7f96594b3) | 2026-11-13 |
 | **Zoox** | Contract Student Worker - Machine Learning Engineer | `Boston, MA` | 🔴 Closed | [Link ↗](https://jobs.lever.co/zoox/79cd1de5-c540-4917-8820-960f65fb8f9e) | 2026-11-13 |
 | **Analog Devices** | Analog Design Engineering Intern | `Canada, Ottawa` | 🔴 Closed | [Link ↗](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Analog-Design-Engineering-Intern_R267446) | 2026-11-12 |
+| **Bosch** | AI Research Intern – Time Series Foundation Models | `Sunnyvale, California, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/BoschGroup/744000161339309) | 2026-11-12 |
 | **Meta** | Research Scientist Intern, TPU(PhD) | `Menlo Park, CA` | 🔴 Closed | [Link ↗](https://www.metacareers.com/jobs/2690374264750493/) | 2026-11-12 |
 | **ServiceNow** | Assoc Detection Engineering Intern  | `Kirkland, Washington, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/ServiceNow/744000161210069) | 2026-11-12 |
 | **ServiceNow** | Assoc Security Engineering & Automation Intern  | `Santa Clara, CALIFORNIA, United States` | 🔴 Closed | [Link ↗](https://jobs.smartrecruiters.com/ServiceNow/744000161209810) | 2026-11-12 |
@@ -1710,6 +1709,7 @@ Amazon, Meta and NVIDIA are now scraped, so their live roles appear in the table
 | **Palantir** | Forward Deployed Software Engineer, Internship - Commercial | `Chicago, IL` | 🔴 Closed | [Link ↗](https://jobs.lever.co/palantir/d5486403-c050-4920-b2e0-91b69b61ebb2) | 2026-09-20 |
 | **Palantir** | Forward Deployed Software Engineer, Internship - Defense Tech | `Washington, D.C.` | 🔴 Closed | [Link ↗](https://jobs.lever.co/palantir/cccfe1bd-f15b-4fe5-b044-c793e7961c1b) | 2026-09-20 |
 | **Palantir** | Forward Deployed Software Engineer, Internship - Intel | `Washington, D.C.` | 🔴 Closed | [Link ↗](https://jobs.lever.co/palantir/9e40d77f-b07c-437b-98e7-def9b0184d89) | 2026-09-20 |
+| **Point72** | Quantitative Research Intern (NLP) | `New York` | 🔴 Closed | [Link ↗](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) | 2026-09-20 |
 | **PsiQuantum** | Intern, Optical Packaging and Characterization Engineer | `Milpitas, California` | 🔴 Closed | [Link ↗](https://www.psiquantum.com/apply?gh_jid=7761881003) | 2026-09-20 |
 | **PsiQuantum** | Intern, System Architecture | `Daresbury, England, United Kingdom; Palo Alto, California, United States; Remote` | 🔴 Closed | [Link ↗](https://www.psiquantum.com/apply?gh_jid=7695577003) | 2026-09-20 |
 | **Replit** | Software Engineer - New Grad (2027) | `Foster City, CA` | 🔴 Closed | [Link ↗](https://jobs.ashbyhq.com/replit/b5e81eae-06f9-4798-8988-2d06ca936dbc) | 2026-09-20 |
