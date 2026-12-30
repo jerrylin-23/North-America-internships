@@ -56,7 +56,7 @@
     "date_added": "2026-12-25"
   },
   {
-    "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+    "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
     "company": "Databricks",
     "location": "New York City, New York; San Francisco, California",
@@ -4616,6 +4616,14 @@
     "date_added": "2026-10-08"
   },
   {
+    "title": "Systems Development Engineer Intern, (US) 2027",
+    "url": "https://www.amazon.jobs/en/jobs/10573984/systems-development-engineer-intern-us-2027",
+    "company": "Amazon",
+    "location": "Bellevue, Washington, USA",
+    "status": "Active",
+    "date_added": "2026-10-08"
+  },
+  {
     "title": "Hardware Engineering Intern",
     "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Hardware-Engineering-Intern_1214159",
     "company": "HPE",
@@ -5484,14 +5492,6 @@
     "url": "https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004",
     "company": "Figma",
     "location": "San Francisco, CA • New York, NY",
-    "status": "Active",
-    "date_added": "2026-09-21"
-  },
-  {
-    "title": "Flight Test Engineer Intern (Spring 2027)",
-    "url": "https://www.zipline.com/open-roles/7999929003?gh_jid=7999929003",
-    "company": "Zipline",
-    "location": "South San Francisco, California, USA",
     "status": "Active",
     "date_added": "2026-09-21"
   },
@@ -10832,14 +10832,6 @@
     "date_added": "2026-10-08"
   },
   {
-    "title": "Systems Development Engineer Intern, (US) 2027",
-    "url": "https://www.amazon.jobs/en/jobs/10573984/systems-development-engineer-intern-us-2027",
-    "company": "Amazon",
-    "location": "Bellevue, Washington, USA",
-    "status": "Closed",
-    "date_added": "2026-10-08"
-  },
-  {
     "title": "Product Development Applications Engineer Intern  (Broadband Plasma Division)",
     "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Applications-Engineer-Intern---Broadband-Plasma-Division-_2641396",
     "company": "KLA",
@@ -12404,6 +12396,14 @@
     "url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/New-York/Sony-Research---Internship-on-Audio-Processing-and-Machine-Learning_JR-119643",
     "company": "Sony",
     "location": "New York",
+    "status": "Closed",
+    "date_added": "2026-09-21"
+  },
+  {
+    "title": "Flight Test Engineer Intern (Spring 2027)",
+    "url": "https://www.zipline.com/open-roles/7999929003?gh_jid=7999929003",
+    "company": "Zipline",
+    "location": "South San Francisco, California, USA",
     "status": "Closed",
     "date_added": "2026-09-21"
   },
