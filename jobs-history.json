@@ -1152,30 +1152,6 @@
     "date_added": "2026-12-01"
   },
   {
-    "title": "Corporate Systems Intern (Summer 2027)",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
-    "company": "Robinhood",
-    "location": "Menlo Park, CA",
-    "status": "Active",
-    "date_added": "2026-12-01"
-  },
-  {
-    "title": "Enterprise Security Intern (Summer 2027)",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
-    "company": "Robinhood",
-    "location": "Menlo Park, CA",
-    "status": "Active",
-    "date_added": "2026-12-01"
-  },
-  {
-    "title": "Software Engineering Intern, iOS (Summer 2027)",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-    "company": "Robinhood",
-    "location": "Menlo Park, CA",
-    "status": "Active",
-    "date_added": "2026-12-01"
-  },
-  {
     "title": "Embedded Software Engineer - University Graduate 2027",
     "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
     "company": "Verkada",
@@ -2460,14 +2436,6 @@
     "url": "https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713",
     "company": "Match Group",
     "location": "Los Angeles, California",
-    "status": "Active",
-    "date_added": "2026-11-07"
-  },
-  {
-    "title": "Research Scientist Intern, Generative AI & 3D Generation (PhD)",
-    "url": "https://www.metacareers.com/jobs/1406087328180524/",
-    "company": "Meta",
-    "location": "Seattle, WA; Burlingame, CA",
     "status": "Active",
     "date_added": "2026-11-07"
   },
@@ -6256,14 +6224,6 @@
     "date_added": "2026-09-20"
   },
   {
-    "title": "Security Risk Management Intern (Summer 2027)",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
-    "company": "Robinhood",
-    "location": "Menlo Park, CA",
-    "status": "Active",
-    "date_added": "2026-09-20"
-  },
-  {
     "title": "(New Grad) Account Development Representative II - Atlanta",
     "url": "https://www.samsara.com/company/careers/roles/8094373?gh_jid=8094373",
     "company": "Samsara",
@@ -7984,6 +7944,30 @@
     "date_added": "2026-12-01"
   },
   {
+    "title": "Corporate Systems Intern (Summer 2027)",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
+    "company": "Robinhood",
+    "location": "Menlo Park, CA",
+    "status": "Closed",
+    "date_added": "2026-12-01"
+  },
+  {
+    "title": "Enterprise Security Intern (Summer 2027)",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
+    "company": "Robinhood",
+    "location": "Menlo Park, CA",
+    "status": "Closed",
+    "date_added": "2026-12-01"
+  },
+  {
+    "title": "Software Engineering Intern, iOS (Summer 2027)",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+    "company": "Robinhood",
+    "location": "Menlo Park, CA",
+    "status": "Closed",
+    "date_added": "2026-12-01"
+  },
+  {
     "title": "Research Intern - AI Systems Architecture and Efficient LLM Inference",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557079428",
     "company": "Microsoft",
@@ -8686,6 +8670,14 @@
     "location": "Washington, D.C.",
     "status": "Closed",
     "date_added": "2026-11-08"
+  },
+  {
+    "title": "Research Scientist Intern, Generative AI & 3D Generation (PhD)",
+    "url": "https://www.metacareers.com/jobs/1406087328180524/",
+    "company": "Meta",
+    "location": "Seattle, WA; Burlingame, CA",
+    "status": "Closed",
+    "date_added": "2026-11-07"
   },
   {
     "title": "Research Intern - AI & Human Systems",
@@ -13476,6 +13468,14 @@
     "url": "https://jobs.ashbyhq.com/rivianvw.tech/e00c49b7-44c1-4f0c-af3c-2c7a7402185b",
     "company": "Rivian and Volkswagen Group Technologies",
     "location": "Vancouver, British Columbia",
+    "status": "Closed",
+    "date_added": "2026-09-20"
+  },
+  {
+    "title": "Security Risk Management Intern (Summer 2027)",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
+    "company": "Robinhood",
+    "location": "Menlo Park, CA",
     "status": "Closed",
     "date_added": "2026-09-20"
   },
